@@ -1,7 +1,24 @@
-// What is the input?
+//brute force
+var twoSum = function (nums, target) {
+  for (let i = 0; i < nums.length; i++) {
+    for (let j = i + 1; j < nums.length; j++) {
+      if (nums[i] + nums[j] === target) {
+        return [i, j];
+      }
+    }
+  }
+};
+//optimal sol
+var twoSum = function (nums, target) {
+  let map = new Map();
 
-// What is the output?
+  for (let i = 0; i < nums.length; i++) {
+    let complement = target - nums[i];
 
-// Can I solve it manually?
+    if (map.has(complement)) {
+      return [map.get(complement), i];
+    }
 
-// What changes between examples?
+    map.set(nums[i], i);
+  }
+};

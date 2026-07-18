@@ -96,6 +96,20 @@ List related questions or variations.
 
 # Recognition clues
 
+## follow up questions
+
+## Mental Model
+
+# Revision Log
+
+| Revision | Date | Status | Notes |
+| -------- | ---- | ------ | ----- |
+| 1        |      |        |       |
+| 2        |      |        |       |
+| 3        |      |        |       |
+
+---
+
 ## Answer these aloud before considering the problem complete:
 
 1. What is the problem asking?
@@ -108,13 +122,3 @@ List related questions or variations.
 8. What edge cases did I consider?
 9. How would I explain this to a junior developer?
 10. What pattern should I recognize the next time I see a similar problem?
-
----
-
-# Revision Log
-
-| Revision | Date | Status | Notes |
-| -------- | ---- | ------ | ----- |
-| 1        |      |        |       |
-| 2        |      |        |       |
-| 3        |      |        |       |
