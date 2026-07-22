@@ -21,9 +21,7 @@ Explain the problem without copying the original statement.
 
 # Step 1 — Understanding the Problem
 
-### Inputs
-
-### Outputs
+### Inputs and Output
 
 ### Constraints
 
