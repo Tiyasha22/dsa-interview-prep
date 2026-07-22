@@ -12,6 +12,7 @@
 | 10  | Arrays | reverse strings                | 🟢     | Jul 21   |
 | 11  | Arrays | merge-arrays-alternately       | 🟢     | Jul 21   |
 | 12  | Arrays | move zeroes                    | 🟢     | Jul 22   |
+| 13  | Arrays | is-sequence                    | 🟢     | Jul 22   |
 
 Legend:
 
