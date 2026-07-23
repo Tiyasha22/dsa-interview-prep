@@ -13,6 +13,8 @@
 | 11  | Arrays | merge-arrays-alternately       | 🟢     | Jul 21   |
 | 12  | Arrays | move zeroes                    | 🟢     | Jul 22   |
 | 13  | Arrays | is-sequence                    | 🟢     | Jul 22   |
+| 14  | Arrays | valid palindrome-II            | 🟢     | Jul 23   |
+| 15  | Arrays | two sum-II                     | 🟢     | Jul 23   |
 
 Legend:
 
