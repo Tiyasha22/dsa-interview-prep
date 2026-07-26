@@ -12,6 +12,7 @@ Move elements in-place
 Subsequence
 Remove/skip at most k characters
 Keep O(1) extra space
+Sorted array + find a pair with target sum
 
 Problems Solved:
 

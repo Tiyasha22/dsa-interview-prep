@@ -1,8 +1,9 @@
 # Problem Name
 
-**Difficulty:**
-
-**Pattern:**
+11. Container With Most Water
+    **Difficulty:**
+    Medium
+    **Pattern:**
 
 **Study Day:**
 **Date:**
@@ -11,7 +12,7 @@
 
 ## Problem Link
 
----
+https://leetcode.com/problems/container-with-most-water/description/
 
 ## Problem Statement (in my own words)
 
@@ -23,7 +24,19 @@ Explain the problem without copying the original statement.
 
 ### Inputs and Output
 
+Input: height = [1,8,6,2,5,4,8,3,7]
+Output: 49
+Explanation: The above vertical lines are represented by array [1,8,6,2,5,4,8,3,7]. In this case, the max area of water (blue section) the container can contain is 49.
+Example 2:
+
+Input: height = [1,1]
+Output: 1
+
 ### Constraints
+
+n == height.length
+2 <= n <= 105
+0 <= height[i] <= 104
 
 ### Clarifying Questions
 
@@ -43,7 +56,12 @@ If this were an interview, what questions would I ask before coding?
 
 # Step 3 — Key Observation
 
-What insight helped transition from the brute force approach to the optimized solution?
+Always move the shorter line.
+Why?
+Because:
+Moving the taller line can never increase the limiting height.
+It only decreases the width.
+Moving the shorter line is the only way to possibly find a taller limiting wall.
 
 ---
 
