@@ -15,7 +15,8 @@
 | 13  | Arrays | is-sequence                    | 🟢     | Jul 22    |
 | 14  | Arrays | valid palindrome-II            | 🟢     | Jul 23    |
 | 15  | Arrays | two sum-II                     | 🟡     | Jul 23-24 |
-| 16  | Arrays | container-with-most-water      | 🟢     | Jul 24    |
+| 16  | Arrays | container-with-most-water      | 🔴     | Jul 24    |
+| 17  | Arrays |                                | 🟢     | Jul 26    |
 
 Legend:
 
