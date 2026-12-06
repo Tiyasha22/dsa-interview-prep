@@ -180,3 +180,9 @@ I'll use two nested loops to examine every unique pair of elements. The outer lo
 • Starting the inner loop at i + 1 avoids duplicate comparisons and self-comparisons.
 • Every valid pair is visited exactly once.
 • Pair-counting problems are often optimized using frequency maps.
+
+# Revision Log
+
+| Revision | Date | Status | Notes |
+| -------- | ---- | ------ | ----- |
+| First solve | 2026-07-13 | 🔴 | moved from progress.md on 2026-12-06 |

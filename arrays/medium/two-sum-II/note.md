@@ -228,3 +228,9 @@ If they're standing too far apart (sum too large), the larger person takes a ste
 If they're too close (sum too small), the smaller person takes a step inward.
 
 They keep adjusting until they meet at the perfect pair.
+
+# Revision Log
+
+| Revision | Date | Status | Notes |
+| -------- | ---- | ------ | ----- |
+| First solve | 2026-07-23 to 2026-07-24 | 🟡 | moved from progress.md on 2026-12-06 |

@@ -216,6 +216,8 @@ This mental model also explains why we decrease the complement's frequency: that
 
 | Revision | Date | Status | Notes |
 | -------- | ---- | ------ | ----- |
+| First solve | 2026-07-26 | ✅ | moved from progress.md on 2026-12-06 |
+| Revision (date only) | 2026-07-31 |  | date from progress.md; status wasn't recorded |
 | 1        |      |        |       |
 | 2        |      |        |       |
 | 3        |      |        |       |

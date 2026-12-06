@@ -45,11 +45,13 @@ If this were an interview, what questions would I ask before coding?
 
 What insight helped transition from the brute force approach to the optimized solution?
 
+How I recognised the pattern (contiguous range? pair? frequency? ordering? traversal? What did I need to remember while scanning?):
+
 ---
 
 # Step 4 — Optimal Solution
 
-Explain the algorithm in plain English before writing any code.
+My reasoning before coding: explain the algorithm in plain English **before** writing any code. Write only what I actually understood, in my own words.
 
 ---
 
@@ -100,11 +102,22 @@ List related questions or variations.
 
 # Revision Log
 
+Every row is one genuine attempt **from a blank file**, without looking at the old solution first. Status: ✅ solved independently · 🟡 needed a hint · 🔴 needed the solution · 🔁 couldn't reproduce it. Targets: next day → ~7 days → 21–30 days.
+
 | Revision | Date | Status | Notes |
 | -------- | ---- | ------ | ----- |
-| 1        |      |        |       |
-| 2        |      |        |       |
-| 3        |      |        |       |
+| First solve |      |        |       |
+| 1 (next day) |      |        |       |
+| 2 (~7 days)  |      |        |       |
+| 3 (21–30 days) |    |        |       |
+
+## Mastered?
+
+- [ ] Solved independently from a blank file
+- [ ] No hints and no peeking at the original solution
+- [ ] Explained the reasoning clearly, out loud
+- [ ] Explained the time and space complexity
+- [ ] Handled at least two relevant follow-up questions
 
 ---
 

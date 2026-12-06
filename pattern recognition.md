@@ -1,3 +1,20 @@
+# How to discover a pattern (the coaching workflow)
+
+The pattern is never announced up front. Before naming it, answer these **one at a time**:
+
+1. What is the problem asking me to maintain or calculate?
+2. What makes the brute force inefficient (what work is repeated)?
+3. Is it about a **contiguous range**, a **pair**, a **frequency**, an **ordering**, or a **traversal**?
+4. What information do I need to **remember** while processing the input?
+5. Which operations happen **repeatedly** (lookup, min/max, insert/remove at the ends, "next greater")?
+6. What makes a particular data structure or algorithm suitable for those operations?
+
+**Hints, if needed:** 1 small nudge → 2 the relevant observation → 3 the general pattern → 4 the key implementation idea. The full solution comes only on request after a genuine attempt.
+
+**After each problem:** add its clues, mental model and questions to the pattern's section below, in my own words. A new pattern gets a new section (Recognition Clues · Problems Solved · Mental Models · Questions to Ask).
+
+---
+
 # Two Pointers
 
 ## Recognition Clues

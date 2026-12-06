@@ -233,3 +233,9 @@ Making the taller wall taller doesn't stop the leak.
 The only hope of holding more water is to replace the shorter wall with a taller one.
 
 So always move the leaking wall.
+
+# Revision Log
+
+| Revision | Date | Status | Notes |
+| -------- | ---- | ------ | ----- |
+| First solve | 2026-07-24 | 🔴 | moved from progress.md on 2026-12-06 |

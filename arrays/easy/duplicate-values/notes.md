@@ -195,3 +195,9 @@ Would my solution still work for a stream of numbers?
 Can I stop early?
 
 Can I explain why my data structure is appropriate?
+
+# Revision Log
+
+| Revision | Date | Status | Notes |
+| -------- | ---- | ------ | ----- |
+| First solve | 2026-07-13 | 🟡 | moved from progress.md on 2026-12-06 |

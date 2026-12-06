@@ -227,6 +227,7 @@ Answer these aloud before considering the problem complete:
 
 | Revision | Date | Status | Notes |
 | -------- | ---- | ------ | ----- |
+| First solve | 2026-07-19 | ✅ | moved from progress.md on 2026-12-06 |
 | 1        |      |        |       |
 | 2        |      |        |       |
 | 3        |      |        |       |

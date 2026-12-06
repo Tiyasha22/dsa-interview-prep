@@ -196,6 +196,7 @@ If you finish the shopping list, you're done.
 
 | Revision | Date | Status | Notes |
 | -------- | ---- | ------ | ----- |
+| First solve | 2026-07-22 | ✅ | moved from progress.md on 2026-12-06 |
 | 1        |      |        |       |
 | 2        |      |        |       |
 | 3        |      |        |       |

@@ -108,6 +108,7 @@ Output: do they want the length or the substring itself?
 
 | Revision | Date | Status | Notes |
 | -------- | ---- | ------ | ----- |
+| First solve | 2026-08-08 | 🟡 | moved from progress.md on 2026-12-06 |
 | 1        |      |        |       |
 | 2        |      |        |       |
 | 3        |      |        |       |

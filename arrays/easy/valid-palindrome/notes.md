@@ -212,6 +212,7 @@ If they eventually meet in the middle without disagreement, the answer is true.
 
 | Revision | Date | Status | Notes |
 | -------- | ---- | ------ | ----- |
+| First solve | 2026-07-16 | 🟡 | moved from progress.md on 2026-12-06 |
 | 1        |      |        |       |
 | 2        |      |        |       |
 | 3        |      |        |       |

@@ -221,6 +221,7 @@ The order within each queue is never disturbed.
 
 | Revision | Date | Status | Notes |
 | -------- | ---- | ------ | ----- |
+| First solve | 2026-07-21 | ✅ | moved from progress.md on 2026-12-06 |
 | 1        |      |        |       |
 | 2        |      |        |       |
 | 3        |      |        |       |

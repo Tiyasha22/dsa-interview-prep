@@ -222,3 +222,9 @@ As long as they read the same letter, they continue walking toward each other.
 When they disagree for the first time, they each get one chance to say,
 "Let's pretend my letter wasn't there."
 If either choice lets them continue matching all the way to the middle, the string can become a palindrome.
+
+# Revision Log
+
+| Revision | Date | Status | Notes |
+| -------- | ---- | ------ | ----- |
+| First solve | 2026-07-23 | ✅ | moved from progress.md on 2026-12-06 |

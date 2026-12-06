@@ -1,6 +1,6 @@
 # Python Notes (learned through DSA)
 
-Python starts from zero here. Each DSA day adds only the Python that day's problems needed, written **in my own words**. Python internals (GIL, asyncio, packaging, memory) come later, in the main program's Python module.
+JavaScript is the primary DSA language; Python is added gradually through **translations of problems already solved in JS** (schedule in `100-day-plan.md`, Section 3). Starting point (from my existing `.py` files): `for`/`range` loops, nested loops, `class Solution` with type hints and `+=` are familiar; `dict`, `set`, sorting and comprehensions are new. Each translation adds only the Python it needed, written **in my own words**. Python internals (GIL, asyncio, packaging, memory) come later, in the main program's Python module.
 
 ## JavaScript → Python quick map
 

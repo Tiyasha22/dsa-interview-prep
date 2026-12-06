@@ -1,324 +1,378 @@
 # 100-Day DSA Plan 🇳🇱
 
-**Goal:** be able to pass the coding rounds at a **product company in the Netherlands**, which means fluent, well-explained mediums, not a race through problem counts.
-**Start:** Day 1 = Sun 6 Dec 2026 → Day 100 = Mon 15 Mar 2027. Dates are targets; the **order** is what matters.
-**Rule (non-negotiable): 2 problems every day, each in JavaScript and then in Python.** On revision days the 2 problems are re-solves from a blank file, followed by JavaScript practice.
-**Time:** 2 hours every morning. (Evenings are for the main program: React first, then Python, GenAI and system design, up to mid-May 2027.)
+**Goal:** to become **independently capable of solving unfamiliar medium problems** (and explaining them) in coding interviews at product companies in the Netherlands.
+This plan optimises for understanding, retention and pattern recognition, **not** for the number of problems completed. Recognising one pattern across five variations is worth more than five unrelated problems done superficially.
 
-Every problem uses the template in [`notes.md`](notes.md); every core problem already has its folder with the template pre-filled (name, difficulty, pattern, day, link). Track everything in [`progress.md`](progress.md).
-
-Difficulty: 🟢 Easy · 🟡 Medium · 🔴 Hard · 🔁 = re-solve from a blank file
-
----
-
-## 1. What Dutch product companies tend to test
-
-> ⚠️ **Assumptions, not verified facts.** This is the commonly reported pattern; check each company's own process (careers page, recruiter, Glassdoor) and log it in `fullstack-interview-prep/career/netherlands-roadmap.md`.
-
-| Round | What it usually looks like | What it means for this plan |
-| --- | --- | --- |
-| Online / phone screen | 1–2 problems, mostly **mediums**, sometimes on HackerRank/CodeSignal | Mediums are 80% of this plan |
-| Coding interview(s) | 1–2 rounds, a medium + follow-ups; **talking through it, clean naming, testing your own code** matter as much as the answer | Step 1 (clarifying questions), Step 5 (dry run) and Step 10 (explanation) are never skipped |
-| Practical / pair programming / take-home | Realistic code: a small class or feature, extended step by step | The "design" problems (Min Stack, LRU Cache, Browser History, Time-Based KV, Trie, Search Suggestions, Calculator) |
-| System design (senior) | 45–60 min, trade-offs | Covered by the system-design track in `fullstack-interview-prep`, not here |
-| Behavioural / values | Weighted heavily: ownership, disagreement, feedback, direct communication | STAR stories in the interview book |
-
-Exceptions: trading firms (Optiver, IMC, Flow Traders and similar) set a much harder DSA bar. They're not the default target; if you choose one, add the hard bonus problems.
+- **Start:** Day 1 = Sun 6 Dec 2026. Dates are **targets**: if a problem needs another session, it carries forward and the dates move with it. The order matters more than the date.
+- **Daily budget:** about **90–120 min**, split into as many short sessions as the day allows. No fixed time of day.
+- **Per study day:** **one primary problem** + a flexible second slot (Section 1).
+- **Tracking:** [`progress.md`](progress.md) (4 columns). Every problem has its own folder with [`notes.md`](notes.md) (the template), its solution and its Revision Log.
 
 ---
 
-## 2. Topic priorities: what to go deep on, what can wait
+## 1. How a study day works
 
-| Tier | Topics | Why | How deep |
-| --- | --- | --- | --- |
-| **A: Master** | Hashing · Two Pointers · Sliding Window · Stack / Monotonic Stack · Binary Search (incl. on the answer) · Linked List · Trees (DFS/BFS/BST) · Graphs (grid BFS/DFS, topological sort) · Heap / Top-K · Intervals · 1-D & classic 2-D DP · **class-design problems** | Most commonly asked in product-company loops | Solve ✅, re-solve, explain in 3 min, answer follow-ups |
-| **B: Solid** | Prefix Sum · Backtracking · Greedy · Trie · Union-Find · Matrix traversal · Dijkstra | Appear regularly, and usually build on Tier A | Solve + one re-solve |
-| **C: Light** | Bit manipulation · Math · MST · hard DP | Rare in NL product loops | Recognise the trick; 1–2 problems each, at the end |
-| **Skip for now** | Segment / Fenwick trees · KMP / Z-algorithm · bitmask & interval DP | Almost never asked at this level | Not in the plan |
+**Priority order** (do them in this order; stop when the budget runs out):
 
-**Your personal focus areas** (from your own Step 8 notes on the first 19 problems):
+1. **Next-day revision (≤ 20 min):** re-solve **yesterday's primary** from a blank file (Section 4).
+2. **The primary problem:** the one thing that must get real attention today.
+3. **The flexible slot**, only if there's time and energy left. Pick **one**:
+   - the day's **pattern partner** (a related problem, listed in the schedule)
+   - a **due revision** (the schedule suggests the ~7-day one)
+   - a **variation** of the primary (e.g. "what if the input were sorted / streamed / had duplicates?")
+   - a **Python translation** of a problem already solved in JavaScript (Section 3)
+   - on an easy day, an extra new problem (partner or bonus)
 
-1. **Hash maps and frequency counting.** Good Pairs 🔴 and Valid Anagram 🔴; in Two Sum and K-Sum Pairs you wrote that you were unsure whether to store the *complement* or the *current number*, and mixed up `map.get(k)` / `map[k]` / `set.add` / `map.set`. → Week 1 is mostly hashing, and hash maps come back in Weeks 2, 3, 6, 12 and 13.
-2. **Explaining *why* a greedy step is safe.** Container With Most Water 🔴 and Best Time to Buy and Sell 🔴 both came down to this. → Re-solved on Days 1 and 7, then the Greedy week (Week 10).
-3. **Loop mechanics.** `return` inside the loop (Good Pairs, K-Sum Pairs), `sum` calculated outside the loop (Two Sum II), a pointer not updated (Good Pairs). → Use the **pre-run checklist** below on every problem.
-4. **Revision has never happened.** No Revision Log has an entry yet. → Revision days are built in, and they count as your 2 problems.
+If the primary takes the whole budget, that's a good day, not a day behind. Never do the flexible slot at the expense of understanding the primary.
+
+**The primary problem in four blocks** (each can be its own sitting):
+
+| Block | What happens |
+| --- | --- |
+| **1. Understand** | Read it carefully · restate it in my own words · input, output, constraints · clarifying questions · work through examples by hand |
+| **2. Reason** | Brute force · why it's too slow · the key observation · recognise the pattern (Section 2) · explain the optimal approach out loud **before** coding |
+| **3. Implement** | Write the JavaScript solution independently · dry run · test normal and edge cases · time and space complexity |
+| **4. Consolidate** | Explain it as in an interview (2–3 min) · record my own mistakes and misconceptions · recognition clues → `pattern recognition.md` · update `progress.md` |
+
+**Pre-run checklist** (from my own recurring bugs): Is every `return` in the right place? Is everything that depends on the pointers recalculated *inside* the loop? Does every pointer move in every branch? Map or Set: `get`/`set`/`has` vs `add`/`has`, and `(map.get(k) || 0) + 1` with the brackets.
+
+**Carry-forward rule:** an unfinished problem continues in the next session from the block where it stopped. Tomorrow's primary waits; nothing is rushed to "finish the day".
 
 ---
 
-## 3. How each morning works (2 hours: 2 problems × JS + Python)
+## 2. Discovering the pattern (how coaching works)
 
-| Chunk | Time | What |
-| --- | --- | --- |
-| 0. Recall | 5 min | Explain **yesterday's** problems aloud in under a minute each, without looking |
-| 1. Understand | 10–15 min | Template Steps 1–2: own-words statement, clarifying questions, brute force |
-| 2. Find the insight | 10–20 min | Step 3–4: key observation and the algorithm **in plain English**, before any code |
-| 3. Code + test (JS) | 15–20 min | Write it in JavaScript, run the pre-run checklist, dry-run 1 normal + 2 edge cases (Steps 5–7) |
-| 4. Python version | 10–15 min | Rewrite the **same** algorithm in Python, learning only the Python this problem needs (see below) |
-| 5. Write up | 10 min | Steps 8–10: mistakes (yours only), interview explanation, recognition clues; log status in `progress.md` |
+The pattern is **never announced up front**. It gets discovered through questions, **one at a time**:
 
-**Pre-run checklist** (from your own recurring bugs):
-- Is every `return` in the right place (after the loop, or deliberately inside it)?
-- Is everything that depends on the pointers recalculated *inside* the loop?
-- Does every loop variable or pointer move in every branch? (Otherwise, infinite loop.)
-- Map or Set? `get`/`set`/`has` vs `add`/`has`, and `(map.get(k) || 0) + 1` with the brackets.
+1. What is the problem asking me to maintain or calculate?
+2. What makes the brute force inefficient (what work is repeated)?
+3. Is it about a **contiguous range**, a **pair**, a **frequency**, an **ordering**, or a **traversal**?
+4. What information do I need to **remember** while processing the input?
+5. Which operations happen **repeatedly** (lookup, min/max, insert/remove at the ends, "next greater")?
+6. What makes a particular data structure or algorithm suitable for those operations?
 
-**Hints:** 4 levels (nudge → direction → name the pattern → key implementation idea). If you ask for the solution after a genuine attempt, it gets explained line by line, marked 🔴 and re-solved on the next revision day.
-**Python (starting from zero):** every problem gets a `.js` and a `.py` file. The algorithm is solved in JavaScript first (your stronger language), so the Python step is only about the *language*: each day Claude teaches just the Python that day's problem needs (e.g. Day 1: `for` loops, strings, `dict`, `len`). You write the rules down in your own words in [`python-notes.md`](python-notes.md). Expect the first ~2 weeks to run past 2 hours while Python is new; that settles once the basics are in. After about Week 4, you can start solving in Python first. Many NL backend/full-stack roles accept or prefer Python. (Python internals such as the GIL, asyncio and packaging are taught in the main program's Python module, not here.)
-**Re-solve files** go in the same problem folder (`resolve-1.js`, `resolve-2.js`, …), and each one gets a row in that problem's Revision Log.
+**Hints are progressive:** Level 1, a small nudge · Level 2, point to the relevant observation · Level 3, name the general pattern · Level 4, the key implementation idea. The full solution comes only when I ask for it after a genuine attempt; then it's explained line by line, marked 🔴, and gets a next-day re-solve. If I'm stuck, the explanation gets simpler and a concrete example gets walked through by hand.
+
+The same workflow is summarised at the top of [`pattern recognition.md`](pattern%20recognition.md).
+
+---
+
+## 3. JavaScript first, Python gradually
+
+**JavaScript is the primary DSA language.** Every primary problem is solved in JS, following: understand → brute force → identify the pattern → explain in plain English → implement in JS → dry run → edge cases → complexity.
+
+**Python is added gradually, never by doubling the workload.** Translations are only of problems **already understood** in JS, so the Python time goes into the language, not the algorithm.
+
+| Weeks | Python practice |
+| --- | --- |
+| Week 1 | **Python check-in** on the Day 7 revision day: walk through my existing `.py` files (Running Sum, Richest Customer Wealth, Best Time to Buy and Sell Stock) to find what I already know (`for`/`range`, nested loops, `class Solution`, `+=`) and what's new (`dict`, `set`, sorting, comprehensions) |
+| Weeks 1–4 | **1 translation a week** (revision day) |
+| Weeks 5–8 | **2 translations a week** (revision day + one flexible slot) |
+| Weeks 9–14 | **2–3 a week**; optionally solve an occasional primary in Python first, once that feels natural |
+
+Each translation teaches only the Python that problem needs, compares it side by side with the JS (dict vs `Map`/object, `set` vs `Set`, list vs array, `sorted`/`sort` with `key=` vs comparators, `for x in` / `enumerate` vs index loops) and goes into [`python-notes.md`](python-notes.md) in my own words. Files: a `.py` next to the `.js` in the same problem folder.
 
 ---
 
 ## 4. Revision system
 
-- **Revision day (every Day 7), 2 hours:**
-  1. **2 re-solves** from a blank file in JS + Python, timed (35 min each) and talking aloud. Pick in this order: this week's 🔴 → this week's 🟡 → the oldest problem not touched for 21+ days.
-  2. **JavaScript practice (30–40 min):** interview questions on JS concepts (predict-the-output, closures, `this`, the event loop, promises/async, prototypes, array methods, immutability), starting from the open gaps in `fullstack-interview-prep/progress/session-log.md`. Answers go in the interview book.
-  3. **10 min:** update `pattern recognition.md` with the week's pattern section.
-- **Daily recall (Chunk 0)** keeps yesterday's problems alive at almost no cost.
-- **Mastered** = latest re-solve is ✅ + you can explain it in 3 minutes + you can answer 2 follow-ups. Only then is a 🔴/🟡 upgraded.
+**Target intervals** (targets, not deadlines): **next day** → **~7 days later** → **21–30 days later**.
+
+- **Next day:** step 1 of every study day (re-solve yesterday's primary).
+- **~7 days:** the schedule suggests it in the flexible slot (same weekday, one week later).
+- **21–30 days:** on the weekly revision day; the schedule lists the candidates.
+
+**Priority when there are more revisions than time:**
+
+1. Problems where I needed the **full solution** (🔴)
+2. Problems where I needed **hints** (🟡)
+3. Problems with significant **implementation mistakes**
+4. Problems solved independently but that I **can't explain confidently**
+5. **Older problems** not revisited for a long time
+
+**Every revision is a genuine attempt from a blank file** (`resolve-1.js`, `resolve-2.js`, … in the problem's folder), without looking at the original solution first. During the revision I'm asked to explain: the pattern · the clues that revealed it · the key observation · why the algorithm works · time and space complexity · the edge cases that could break it. Each attempt becomes a row in the problem's Revision Log, and `progress.md` gets the new status and date.
+
+**Mastery:** a problem is mastered only when I (1) solve it from a blank file, (2) without hints or the original solution, (3) explain the reasoning clearly, (4) explain the complexity, and (5) handle at least two relevant follow-up questions. Understanding or copying a solution is **not** mastery. (Checklist at the bottom of every `notes.md`.)
+
+**Weekly revision day (Days 7, 14, 21 …), within the same 90–120 min budget:**
+
+1. **Re-solves** from a blank file: the ones the schedule suggests plus this week's 🔴/🟡, picked by the priority list above. As many as fit; quality over count.
+2. **Python translation** (Section 3).
+3. **JavaScript practice (~30 min):** interview questions on JS concepts (closures, `this`, the event loop, promises/async, prototypes, array methods, immutability), starting from the open gaps in `fullstack-interview-prep/progress/session-log.md`.
+4. **10 min:** add or update the week's section in `pattern recognition.md`.
 
 ---
 
-## 5. The schedule
+## 5. Topic priorities
+
+| Tier | Topics | Why | How deep |
+| --- | --- | --- | --- |
+| **A: Master** | Hashing · Two Pointers · Sliding Window · Stack / Monotonic Stack · Binary Search (incl. on the answer) · Linked List · Trees (DFS/BFS/BST) · Graphs (grid BFS/DFS, topological sort) · Heap / Top-K · Intervals · 1-D & classic 2-D DP · **class-design problems** | The core of most product-company coding rounds (assumption, see Section 6) | Mastery definition above |
+| **B: Solid** | Prefix Sum · Backtracking · Greedy · Trie · Union-Find · Matrix traversal · Dijkstra | Appear regularly; build on Tier A | Solve + revisions |
+| **C: Light** | Bit manipulation · Math · MST · hard DP | Rarer at this level | Recognise the trick |
+| **Not in the plan** | Segment / Fenwick trees · KMP / Z-algorithm · bitmask & interval DP | Very rarely asked at this level | — |
+
+**My personal focus areas** (from my own Step 8 notes on the first 19 problems): **hash maps and frequency counting** (Good Pairs 🔴, Valid Anagram 🔴; storing the complement vs the current number; `Map`/`Set` syntax) · **explaining why a greedy step is safe** (Container 🔴, Best Time 🔴) · **loop mechanics** (`return` inside the loop, values not recalculated inside the loop) · **revision has never happened** (no Revision Log entries before Day 1).
+
+---
+
+## 6. Netherlands interviews: keep it realistic
+
+> ⚠️ **The table below is an assumption** (commonly reported patterns), not verified fact. It guides priorities; it doesn't predict any specific company.
+
+| Round | What is commonly reported | What this plan does about it |
+| --- | --- | --- |
+| Screen | 1–2 problems, mostly mediums | The primary problems are mostly mediums |
+| Coding interview(s) | A medium + follow-ups; communication, clean code and self-testing weigh heavily | Blocks 1–4 are never skipped; every solution gets a dry run, edge cases and an interview explanation |
+| Practical / pair programming / take-home | Realistic code: a small class or feature, extended step by step | The class-design problems (Min Stack, Design Circular Queue, Browser History, Calculator, LRU Cache, Time-Based KV, Trie, Search Suggestions, Median Finder) |
+| System design / behavioural | Separate tracks | `fullstack-interview-prep` |
+
+Trading firms (e.g. Optiver, IMC) are commonly reported to set a much harder DSA bar; that's a different preparation.
+
+**When a specific company becomes relevant:**
+
+1. Check the company's **current** recruitment information (careers page, the recruiter's description of the process).
+2. Verify the expected interview format with the recruiter.
+3. Keep **official information** separate from **reported experiences** (Glassdoor, blogs), and label which is which in `fullstack-interview-prep/career/netherlands-roadmap.md`.
+4. Adapt the mock interviews to that role and format.
+
+**What every session trains, whatever the company:** clean, readable code · clear communication · clarifying questions · reasoning before implementation · testing and edge cases · time and space complexity · follow-up questions · explaining trade-offs. **Not** raw LeetCode speed.
+
+---
+
+## 7. The schedule
+
+Each study day: **Primary** (required) · **Flexible slot** (pick one, optional). The next-day revision of yesterday's primary is implied every day and not repeated in the table. Difficulty is plain text; status emojis belong only to `progress.md`.
 
 ### Week 1 · Review + Hashing + Two Pointers (Days 1–7, Dec 6 – Dec 12)
 
 Fix the weakest base first: HashMap/frequency counting and two-pointer reasoning. Everything later (sliding window, prefix sum, graphs) leans on hash maps.
 
-| Day | Date | Problem 1 | Problem 2 | Folder |
-| --: | --- | --- | --- | --- |
-| 1 | Dec 6 | 🔁 Valid Anagram | 🔁 Container With Most Water | `arrays/easy`, `arrays/medium` |
-| 2 | Dec 7 | 🟡 Group Anagrams | 🟡 Top K Frequent Elements | `arrays/medium` |
-| 3 | Dec 8 | 🟡 Longest Consecutive Sequence | 🟡 Product of Array Except Self | `arrays/medium` |
-| 4 | Dec 9 | 🟡 Valid Sudoku | 🟡 Spiral Matrix | `arrays/medium` |
-| 5 | Dec 10 | 🟢 Remove Duplicates from Sorted Array | 🟡 Sort Colors | `arrays/easy`, `arrays/medium` |
-| 6 | Dec 11 | 🔴 Trapping Rain Water | 🟡 Boats to Save People | `arrays/hard`, `arrays/medium` |
-| 7 | Dec 12 | **Revision:** 🔁 Number of Good Pairs + 🟨 JS practice | 🔁 Best Time to Buy and Sell Stock | `arrays/easy` |
+| Day | Date | Primary | Difficulty | Flexible slot (pick one) | Folder |
+| --: | --- | --- | --- | --- | --- |
+| 1 | Dec 6 | **Review day:** re-solve Valid Anagram + Container With Most Water from a blank file; review every pattern so far ([`revision/day-01-review.md`](revision/day-01-review.md)) | Easy · Medium | — | `arrays/easy`, `arrays/medium` |
+| 2 | Dec 7 | Group Anagrams | Medium | Partner: Top K Frequent Elements (Medium) | `arrays/medium` |
+| 3 | Dec 8 | Longest Consecutive Sequence | Medium | Partner: Product of Array Except Self (Medium) | `arrays/medium` |
+| 4 | Dec 9 | Valid Sudoku | Medium | Partner: Spiral Matrix (Medium) | `arrays/medium` |
+| 5 | Dec 10 | Sort Colors | Medium | Partner: Remove Duplicates from Sorted Array (Easy) | `arrays/medium` |
+| 6 | Dec 11 | Trapping Rain Water | Hard | Partner: Boats to Save People (Medium) | `arrays/hard` |
+| 7 | Dec 12 | **Revision day** | — | Re-solve **Number of Good Pairs** + **Best Time to Buy and Sell Stock** (both needed the solution) · **Python check-in** · + this week's 🔴/🟡 · JS practice | each problem's own folder |
 
 ### Week 2 · Sliding Window (Days 8–14, Dec 13 – Dec 19)
 
 Fixed and variable windows. The question to master: when does the window grow, when does it shrink, and what does it store?
 
-| Day | Date | Problem 1 | Problem 2 | Folder |
-| --: | --- | --- | --- | --- |
-| 8 | Dec 13 | 🔁 Longest Substring Without Repeating Characters | 🟢 Maximum Average Subarray I | `arrays/medium`, `sliding-window/easy` |
-| 9 | Dec 14 | 🟡 Minimum Size Subarray Sum | 🟡 Max Consecutive Ones III | `sliding-window/medium` |
-| 10 | Dec 15 | 🟡 Longest Repeating Character Replacement | 🟡 Fruit Into Baskets | `sliding-window/medium` |
-| 11 | Dec 16 | 🟡 Permutation in String | 🟡 Find All Anagrams in a String | `sliding-window/medium` |
-| 12 | Dec 17 | 🟡 Subarray Product Less Than K | 🟢 Contains Duplicate II | `sliding-window/medium`, `sliding-window/easy` |
-| 13 | Dec 18 | 🔴 Minimum Window Substring | 🔴 Sliding Window Maximum | `sliding-window/hard` |
-| 14 | Dec 19 | **Revision:** 🔁 re-solve #1 + 🟨 JS practice | 🔁 re-solve #2 | (each problem's own folder) |
+| Day | Date | Primary | Difficulty | Flexible slot (pick one) | Folder |
+| --: | --- | --- | --- | --- | --- |
+| 8 | Dec 13 | Maximum Average Subarray I | Easy | **Recommended:** re-solve Longest Substring Without Repeating Characters and finish its notes | `sliding-window/easy` |
+| 9 | Dec 14 | Minimum Size Subarray Sum | Medium | Partner: Max Consecutive Ones III (Medium) · or 7-day revision: Group Anagrams | `sliding-window/medium` |
+| 10 | Dec 15 | Longest Repeating Character Replacement | Medium | Partner: Fruit Into Baskets (Medium) · or 7-day revision: Longest Consecutive Sequence | `sliding-window/medium` |
+| 11 | Dec 16 | Permutation in String | Medium | Partner: Find All Anagrams in a String (Medium) · or 7-day revision: Valid Sudoku | `sliding-window/medium` |
+| 12 | Dec 17 | Subarray Product Less Than K | Medium | Partner: Contains Duplicate II (Easy) · or 7-day revision: Sort Colors | `sliding-window/medium` |
+| 13 | Dec 18 | Minimum Window Substring | Hard | Partner: Sliding Window Maximum (Hard) · or 7-day revision: Trapping Rain Water | `sliding-window/hard` |
+| 14 | Dec 19 | **Revision day** | — | Re-solve from before the plan: 3Sum (🟡), Two Sum II (🟡) · + this week's 🔴/🟡 · JS practice · Python translation | each problem's own folder |
 
 ### Week 3 · Prefix Sum + Stack (Days 15–21, Dec 20 – Dec 26)
 
 Prefix sum + hash map (the 'have I seen sum − k before?' trick), then the stack basics.
 
-| Day | Date | Problem 1 | Problem 2 | Folder |
-| --: | --- | --- | --- | --- |
-| 15 | Dec 20 | 🟢 Find Pivot Index | 🟢 Range Sum Query - Immutable | `prefix-sum/easy` |
-| 16 | Dec 21 | 🟡 Subarray Sum Equals K | 🟡 Contiguous Array | `prefix-sum/medium` |
-| 17 | Dec 22 | 🟡 Continuous Subarray Sum | 🟡 Subarray Sums Divisible by K | `prefix-sum/medium` |
-| 18 | Dec 23 | 🟢 Valid Parentheses | 🟡 Min Stack | `stack/easy`, `stack/medium` |
-| 19 | Dec 24 | 🟡 Evaluate Reverse Polish Notation | 🟡 Decode String | `stack/medium` |
-| 20 | Dec 25 | 🟡 Asteroid Collision | 🟡 Simplify Path | `stack/medium` |
-| 21 | Dec 26 | **Revision:** 🔁 re-solve #1 + 🟨 JS practice | 🔁 re-solve #2 | (each problem's own folder) |
+| Day | Date | Primary | Difficulty | Flexible slot (pick one) | Folder |
+| --: | --- | --- | --- | --- | --- |
+| 15 | Dec 20 | Find Pivot Index | Easy | Partner: Range Sum Query - Immutable (Easy) · or 7-day revision: Maximum Average Subarray I | `prefix-sum/easy` |
+| 16 | Dec 21 | Subarray Sum Equals K | Medium | Partner: Contiguous Array (Medium) · or 7-day revision: Minimum Size Subarray Sum | `prefix-sum/medium` |
+| 17 | Dec 22 | Continuous Subarray Sum | Medium | Partner: Subarray Sums Divisible by K (Medium) · or 7-day revision: Longest Repeating Character Replacement | `prefix-sum/medium` |
+| 18 | Dec 23 | Valid Parentheses | Easy | Partner: Evaluate Reverse Polish Notation (Medium) · or 7-day revision: Permutation in String | `stack/easy` |
+| 19 | Dec 24 | Min Stack | Medium | Partner: Simplify Path (Medium) · or 7-day revision: Subarray Product Less Than K | `stack/medium` |
+| 20 | Dec 25 | Decode String | Medium | Partner: Asteroid Collision (Medium) · or 7-day revision: Minimum Window Substring | `stack/medium` |
+| 21 | Dec 26 | **Revision day** | — | Re-solve from before the plan: Contains Duplicate (🟡), Valid Palindrome (🟡), Running Sum of 1D Array (🟡) · + this week's 🔴/🟡 · JS practice · Python translation | each problem's own folder |
 
 ### Week 4 · Monotonic Stack, Queue & Design (Days 22–28, Dec 27 – Jan 2)
 
 'Next greater/smaller' problems, plus small class-design problems, which product companies like because they look like real code.
 
-| Day | Date | Problem 1 | Problem 2 | Folder |
-| --: | --- | --- | --- | --- |
-| 22 | Dec 27 | 🟡 Daily Temperatures | 🟢 Next Greater Element I | `stack/medium`, `stack/easy` |
-| 23 | Dec 28 | 🟡 Online Stock Span | 🟡 Remove K Digits | `stack/medium` |
-| 24 | Dec 29 | 🟡 Car Fleet | 🔴 Largest Rectangle in Histogram | `stack/medium`, `stack/hard` |
-| 25 | Dec 30 | 🟢 Implement Queue using Stacks | 🟡 Design Circular Queue | `queue/easy`, `queue/medium` |
-| 26 | Dec 31 | 🟢 Number of Recent Calls | 🟡 Design Browser History | `queue/easy`, `stack/medium` |
-| 27 | Jan 1 | 🟡 Remove All Adjacent Duplicates in String II | 🟡 Basic Calculator II | `stack/medium` |
-| 28 | Jan 2 | **Revision:** 🔁 re-solve #1 + 🟨 JS practice | 🔁 re-solve #2 | (each problem's own folder) |
+| Day | Date | Primary | Difficulty | Flexible slot (pick one) | Folder |
+| --: | --- | --- | --- | --- | --- |
+| 22 | Dec 27 | Daily Temperatures | Medium | Partner: Next Greater Element I (Easy) · or 7-day revision: Find Pivot Index | `stack/medium` |
+| 23 | Dec 28 | Online Stock Span | Medium | Partner: Remove K Digits (Medium) · or 7-day revision: Subarray Sum Equals K | `stack/medium` |
+| 24 | Dec 29 | Largest Rectangle in Histogram | Hard | Partner: Car Fleet (Medium) · or 7-day revision: Continuous Subarray Sum | `stack/hard` |
+| 25 | Dec 30 | Design Circular Queue | Medium | Partner: Implement Queue using Stacks (Easy) · or 7-day revision: Valid Parentheses | `queue/medium` |
+| 26 | Dec 31 | Design Browser History | Medium | Partner: Number of Recent Calls (Easy) · or 7-day revision: Min Stack | `stack/medium` |
+| 27 | Jan 1 | Basic Calculator II | Medium | Partner: Remove All Adjacent Duplicates in String II (Medium) · or 7-day revision: Decode String | `stack/medium` |
+| 28 | Jan 2 | **Revision day** | — | 21–30-day candidates: Group Anagrams, Longest Consecutive Sequence, Valid Sudoku, Sort Colors, Trapping Rain Water · + this week's 🔴/🟡 · JS practice · Python translation | each problem's own folder |
 
 ### Week 5 · Binary Search (Days 29–35, Jan 3 – Jan 9)
 
 Classic search, then 'binary search on the answer': the senior-level skill of noticing a hidden monotonic condition.
 
-| Day | Date | Problem 1 | Problem 2 | Folder |
-| --: | --- | --- | --- | --- |
-| 29 | Jan 3 | 🟢 Binary Search | 🟢 Search Insert Position | `binary-search/easy` |
-| 30 | Jan 4 | 🟢 First Bad Version | 🟡 Find First and Last Position of Element in Sorted Array | `binary-search/easy`, `binary-search/medium` |
-| 31 | Jan 5 | 🟡 Search a 2D Matrix | 🟡 Find Peak Element | `binary-search/medium` |
-| 32 | Jan 6 | 🟡 Find Minimum in Rotated Sorted Array | 🟡 Search in Rotated Sorted Array | `binary-search/medium` |
-| 33 | Jan 7 | 🟡 Koko Eating Bananas | 🟡 Capacity To Ship Packages Within D Days | `binary-search/medium` |
-| 34 | Jan 8 | 🟡 Time Based Key-Value Store | 🔴 Split Array Largest Sum | `binary-search/medium`, `binary-search/hard` |
-| 35 | Jan 9 | **Revision:** 🔁 re-solve #1 + 🟨 JS practice | 🔁 re-solve #2 | (each problem's own folder) |
+| Day | Date | Primary | Difficulty | Flexible slot (pick one) | Folder |
+| --: | --- | --- | --- | --- | --- |
+| 29 | Jan 3 | Binary Search | Easy | Partner: Search Insert Position (Easy) · or 7-day revision: Daily Temperatures | `binary-search/easy` |
+| 30 | Jan 4 | Find First and Last Position of Element in Sorted Array | Medium | Partner: First Bad Version (Easy) · or 7-day revision: Online Stock Span | `binary-search/medium` |
+| 31 | Jan 5 | Search a 2D Matrix | Medium | Partner: Find Peak Element (Medium) · or 7-day revision: Largest Rectangle in Histogram | `binary-search/medium` |
+| 32 | Jan 6 | Search in Rotated Sorted Array | Medium | Partner: Find Minimum in Rotated Sorted Array (Medium) · or 7-day revision: Design Circular Queue | `binary-search/medium` |
+| 33 | Jan 7 | Koko Eating Bananas | Medium | Partner: Capacity To Ship Packages Within D Days (Medium) · or 7-day revision: Design Browser History | `binary-search/medium` |
+| 34 | Jan 8 | Time Based Key-Value Store | Medium | Partner: Split Array Largest Sum (Hard) · or 7-day revision: Basic Calculator II | `binary-search/medium` |
+| 35 | Jan 9 | **Revision day** | — | 21–30-day candidates: Sort Colors, Trapping Rain Water, Maximum Average Subarray I, Minimum Size Subarray Sum, Longest Repeating Character Replacement, Permutation in String, Subarray Product Less Than K, Minimum Window Substring · + this week's 🔴/🟡 · JS practice · Python translation | each problem's own folder |
 
 ### Week 6 · Linked List (Days 36–42, Jan 10 – Jan 16)
 
 Pointer rewiring with diagrams (your 'arrow rule' applies directly), fast & slow pointers, and LRU Cache, one of the most-asked design problems.
 
-| Day | Date | Problem 1 | Problem 2 | Folder |
-| --: | --- | --- | --- | --- |
-| 36 | Jan 10 | 🟢 Reverse Linked List | 🟢 Merge Two Sorted Lists | `linked-list/easy` |
-| 37 | Jan 11 | 🟢 Linked List Cycle | 🟢 Middle of the Linked List | `linked-list/easy` |
-| 38 | Jan 12 | 🟡 Remove Nth Node From End of List | 🟢 Palindrome Linked List | `linked-list/medium`, `linked-list/easy` |
-| 39 | Jan 13 | 🟡 Reorder List | 🟡 Add Two Numbers | `linked-list/medium` |
-| 40 | Jan 14 | 🟡 Linked List Cycle II | 🟡 Copy List with Random Pointer | `linked-list/medium` |
-| 41 | Jan 15 | 🟡 LRU Cache | 🔴 Reverse Nodes in k-Group | `linked-list/medium`, `linked-list/hard` |
-| 42 | Jan 16 | **Revision:** 🔁 re-solve #1 + 🟨 JS practice | 🔁 re-solve #2 | (each problem's own folder) |
+| Day | Date | Primary | Difficulty | Flexible slot (pick one) | Folder |
+| --: | --- | --- | --- | --- | --- |
+| 36 | Jan 10 | Reverse Linked List | Easy | Partner: Merge Two Sorted Lists (Easy) · or 7-day revision: Binary Search | `linked-list/easy` |
+| 37 | Jan 11 | Linked List Cycle | Easy | Partner: Middle of the Linked List (Easy) · or 7-day revision: Find First and Last Position of Element in Sorted Array | `linked-list/easy` |
+| 38 | Jan 12 | Remove Nth Node From End of List | Medium | Partner: Palindrome Linked List (Easy) · or 7-day revision: Search a 2D Matrix | `linked-list/medium` |
+| 39 | Jan 13 | Reorder List | Medium | Partner: Add Two Numbers (Medium) · or 7-day revision: Search in Rotated Sorted Array | `linked-list/medium` |
+| 40 | Jan 14 | Copy List with Random Pointer | Medium | Partner: Linked List Cycle II (Medium) · or 7-day revision: Koko Eating Bananas | `linked-list/medium` |
+| 41 | Jan 15 | LRU Cache | Medium | Partner: Reverse Nodes in k-Group (Hard) · or 7-day revision: Time Based Key-Value Store | `linked-list/medium` |
+| 42 | Jan 16 | **Revision day** | — | 21–30-day candidates: Subarray Product Less Than K, Minimum Window Substring, Find Pivot Index, Subarray Sum Equals K, Continuous Subarray Sum, Valid Parentheses, Min Stack, Decode String · + this week's 🔴/🟡 · JS practice · Python translation | each problem's own folder |
 
 ### Week 7 · Binary Trees (Days 43–49, Jan 17 – Jan 23)
 
 Recursion done properly: what does each call return, and what does the parent do with it? DFS, then BFS with a queue.
 
-| Day | Date | Problem 1 | Problem 2 | Folder |
-| --: | --- | --- | --- | --- |
-| 43 | Jan 17 | 🟢 Maximum Depth of Binary Tree | 🟢 Invert Binary Tree | `trees/easy` |
-| 44 | Jan 18 | 🟢 Same Tree | 🟢 Symmetric Tree | `trees/easy` |
-| 45 | Jan 19 | 🟢 Diameter of Binary Tree | 🟢 Balanced Binary Tree | `trees/easy` |
-| 46 | Jan 20 | 🟢 Subtree of Another Tree | 🟡 Path Sum II | `trees/easy`, `trees/medium` |
-| 47 | Jan 21 | 🟡 Binary Tree Level Order Traversal | 🟡 Binary Tree Right Side View | `trees/medium` |
-| 48 | Jan 22 | 🟡 Lowest Common Ancestor of a Binary Tree | 🟡 Count Good Nodes in Binary Tree | `trees/medium` |
-| 49 | Jan 23 | **Revision:** 🔁 re-solve #1 + 🟨 JS practice | 🔁 re-solve #2 | (each problem's own folder) |
+| Day | Date | Primary | Difficulty | Flexible slot (pick one) | Folder |
+| --: | --- | --- | --- | --- | --- |
+| 43 | Jan 17 | Maximum Depth of Binary Tree | Easy | Partner: Invert Binary Tree (Easy) · or 7-day revision: Reverse Linked List | `trees/easy` |
+| 44 | Jan 18 | Same Tree | Easy | Partner: Symmetric Tree (Easy) · or 7-day revision: Linked List Cycle | `trees/easy` |
+| 45 | Jan 19 | Diameter of Binary Tree | Easy | Partner: Balanced Binary Tree (Easy) · or 7-day revision: Remove Nth Node From End of List | `trees/easy` |
+| 46 | Jan 20 | Path Sum II | Medium | Partner: Subtree of Another Tree (Easy) · or 7-day revision: Reorder List | `trees/medium` |
+| 47 | Jan 21 | Binary Tree Level Order Traversal | Medium | Partner: Binary Tree Right Side View (Medium) · or 7-day revision: Copy List with Random Pointer | `trees/medium` |
+| 48 | Jan 22 | Lowest Common Ancestor of a Binary Tree | Medium | Partner: Count Good Nodes in Binary Tree (Medium) · or 7-day revision: LRU Cache | `trees/medium` |
+| 49 | Jan 23 | **Revision day** | — | 21–30-day candidates: Min Stack, Decode String, Daily Temperatures, Online Stock Span, Largest Rectangle in Histogram, Design Circular Queue, Design Browser History, Basic Calculator II · + this week's 🔴/🟡 · JS practice · Python translation | each problem's own folder |
 
 ### Week 8 · BST, Tree Construction & Trie (Days 50–56, Jan 24 – Jan 30)
 
 BST properties, building and serialising trees, and tries. Search Suggestions is autocomplete, a very 'product' problem.
 
-| Day | Date | Problem 1 | Problem 2 | Folder |
-| --: | --- | --- | --- | --- |
-| 50 | Jan 24 | 🟡 Validate Binary Search Tree | 🟡 Kth Smallest Element in a BST | `trees/medium` |
-| 51 | Jan 25 | 🟡 Lowest Common Ancestor of a Binary Search Tree | 🟡 Delete Node in a BST | `trees/medium` |
-| 52 | Jan 26 | 🟡 Construct Binary Tree from Preorder and Inorder Traversal | 🟡 Binary Tree Zigzag Level Order Traversal | `trees/medium` |
-| 53 | Jan 27 | 🔴 Binary Tree Maximum Path Sum | 🔴 Serialize and Deserialize Binary Tree | `trees/hard` |
-| 54 | Jan 28 | 🟡 Implement Trie (Prefix Tree) | 🟡 Design Add and Search Words Data Structure | `trie/medium` |
-| 55 | Jan 29 | 🟡 Search Suggestions System | 🔴 Word Search II | `trie/medium`, `trie/hard` |
-| 56 | Jan 30 | **Revision:** 🔁 re-solve #1 + 🟨 JS practice | 🔁 re-solve #2 | (each problem's own folder) |
+| Day | Date | Primary | Difficulty | Flexible slot (pick one) | Folder |
+| --: | --- | --- | --- | --- | --- |
+| 50 | Jan 24 | Validate Binary Search Tree | Medium | Partner: Kth Smallest Element in a BST (Medium) · or 7-day revision: Maximum Depth of Binary Tree | `trees/medium` |
+| 51 | Jan 25 | Lowest Common Ancestor of a Binary Search Tree | Medium | Partner: Delete Node in a BST (Medium) · or 7-day revision: Same Tree | `trees/medium` |
+| 52 | Jan 26 | Construct Binary Tree from Preorder and Inorder Traversal | Medium | Partner: Binary Tree Zigzag Level Order Traversal (Medium) · or 7-day revision: Diameter of Binary Tree | `trees/medium` |
+| 53 | Jan 27 | Serialize and Deserialize Binary Tree | Hard | Partner: Binary Tree Maximum Path Sum (Hard) · or 7-day revision: Path Sum II | `trees/hard` |
+| 54 | Jan 28 | Implement Trie (Prefix Tree) | Medium | Partner: Design Add and Search Words Data Structure (Medium) · or 7-day revision: Binary Tree Level Order Traversal | `trie/medium` |
+| 55 | Jan 29 | Search Suggestions System | Medium | Partner: Word Search II (Hard) · or 7-day revision: Lowest Common Ancestor of a Binary Tree | `trie/medium` |
+| 56 | Jan 30 | **Revision day** | — | 21–30-day candidates: Design Browser History, Basic Calculator II, Binary Search, Find First and Last Position of Element in Sorted Array, Search a 2D Matrix, Search in Rotated Sorted Array, Koko Eating Bananas, Time Based Key-Value Store · + this week's 🔴/🟡 · JS practice · Python translation | each problem's own folder |
 
 ### Week 9 · Heap & Intervals (Days 57–63, Jan 31 – Feb 6)
 
 JavaScript has no built-in heap: write a MinHeap class once (Day 57) and reuse it. Intervals = sort first, then sweep.
 
-| Day | Date | Problem 1 | Problem 2 | Folder |
-| --: | --- | --- | --- | --- |
-| 57 | Jan 31 | 🟢 Kth Largest Element in a Stream | 🟢 Last Stone Weight | `heap/easy` |
-| 58 | Feb 1 | 🟡 Kth Largest Element in an Array | 🟡 K Closest Points to Origin | `heap/medium` |
-| 59 | Feb 2 | 🟡 Task Scheduler | 🟡 Top K Frequent Words | `heap/medium` |
-| 60 | Feb 3 | 🔴 Find Median from Data Stream | 🔴 Merge k Sorted Lists | `heap/hard` |
-| 61 | Feb 4 | 🟡 Merge Intervals | 🟡 Insert Interval | `intervals/medium` |
-| 62 | Feb 5 | 🟡 Non-overlapping Intervals | 🟡 Minimum Number of Arrows to Burst Balloons | `intervals/medium` |
-| 63 | Feb 6 | **Revision:** 🔁 re-solve #1 + 🟨 JS practice | 🔁 re-solve #2 | (each problem's own folder) |
+| Day | Date | Primary | Difficulty | Flexible slot (pick one) | Folder |
+| --: | --- | --- | --- | --- | --- |
+| 57 | Jan 31 | Kth Largest Element in a Stream | Easy | Partner: Last Stone Weight (Easy) · or 7-day revision: Validate Binary Search Tree | `heap/easy` |
+| 58 | Feb 1 | Kth Largest Element in an Array | Medium | Partner: K Closest Points to Origin (Medium) · or 7-day revision: Lowest Common Ancestor of a Binary Search Tree | `heap/medium` |
+| 59 | Feb 2 | Task Scheduler | Medium | Partner: Top K Frequent Words (Medium) · or 7-day revision: Construct Binary Tree from Preorder and Inorder Traversal | `heap/medium` |
+| 60 | Feb 3 | Find Median from Data Stream | Hard | Partner: Merge k Sorted Lists (Hard) · or 7-day revision: Serialize and Deserialize Binary Tree | `heap/hard` |
+| 61 | Feb 4 | Merge Intervals | Medium | Partner: Insert Interval (Medium) · or 7-day revision: Implement Trie (Prefix Tree) | `intervals/medium` |
+| 62 | Feb 5 | Non-overlapping Intervals | Medium | Partner: Minimum Number of Arrows to Burst Balloons (Medium) · or 7-day revision: Search Suggestions System | `intervals/medium` |
+| 63 | Feb 6 | **Revision day** | — | 21–30-day candidates: Koko Eating Bananas, Time Based Key-Value Store, Reverse Linked List, Linked List Cycle, Remove Nth Node From End of List, Reorder List, Copy List with Random Pointer, LRU Cache · + this week's 🔴/🟡 · JS practice · Python translation | each problem's own folder |
 
 ### Week 10 · Greedy & Backtracking (Days 64–70, Feb 7 – Feb 13)
 
 Greedy: prove the local choice is safe (your Best Time / Container gap). Backtracking: choose → explore → un-choose.
 
-| Day | Date | Problem 1 | Problem 2 | Folder |
-| --: | --- | --- | --- | --- |
-| 64 | Feb 7 | 🟡 Maximum Subarray | 🟡 Jump Game | `greedy/medium` |
-| 65 | Feb 8 | 🟡 Jump Game II | 🟡 Gas Station | `greedy/medium` |
-| 66 | Feb 9 | 🟡 Partition Labels | 🟡 Hand of Straights | `greedy/medium` |
-| 67 | Feb 10 | 🟡 Subsets | 🟡 Combination Sum | `backtracking/medium` |
-| 68 | Feb 11 | 🟡 Permutations | 🟡 Subsets II | `backtracking/medium` |
-| 69 | Feb 12 | 🟡 Letter Combinations of a Phone Number | 🟡 Word Search | `backtracking/medium` |
-| 70 | Feb 13 | **Revision:** 🔁 re-solve #1 + 🟨 JS practice | 🔁 re-solve #2 | (each problem's own folder) |
+| Day | Date | Primary | Difficulty | Flexible slot (pick one) | Folder |
+| --: | --- | --- | --- | --- | --- |
+| 64 | Feb 7 | Maximum Subarray | Medium | Partner: Jump Game (Medium) · or 7-day revision: Kth Largest Element in a Stream | `greedy/medium` |
+| 65 | Feb 8 | Gas Station | Medium | Partner: Jump Game II (Medium) · or 7-day revision: Kth Largest Element in an Array | `greedy/medium` |
+| 66 | Feb 9 | Partition Labels | Medium | Partner: Hand of Straights (Medium) · or 7-day revision: Task Scheduler | `greedy/medium` |
+| 67 | Feb 10 | Subsets | Medium | Partner: Combination Sum (Medium) · or 7-day revision: Find Median from Data Stream | `backtracking/medium` |
+| 68 | Feb 11 | Permutations | Medium | Partner: Subsets II (Medium) · or 7-day revision: Merge Intervals | `backtracking/medium` |
+| 69 | Feb 12 | Word Search | Medium | Partner: Letter Combinations of a Phone Number (Medium) · or 7-day revision: Non-overlapping Intervals | `backtracking/medium` |
+| 70 | Feb 13 | **Revision day** | — | 21–30-day candidates: Copy List with Random Pointer, LRU Cache, Maximum Depth of Binary Tree, Same Tree, Diameter of Binary Tree, Path Sum II, Binary Tree Level Order Traversal, Lowest Common Ancestor of a Binary Tree · + this week's 🔴/🟡 · JS practice · Python translation | each problem's own folder |
 
 ### Week 11 · Backtracking (finish) + Graphs I (Days 71–77, Feb 14 – Feb 20)
 
 Grids are graphs. BFS for shortest steps, DFS for 'explore everything connected'.
 
-| Day | Date | Problem 1 | Problem 2 | Folder |
-| --: | --- | --- | --- | --- |
-| 71 | Feb 14 | 🟡 Combination Sum II | 🟡 Generate Parentheses | `backtracking/medium` |
-| 72 | Feb 15 | 🟡 Palindrome Partitioning | 🔴 N-Queens | `backtracking/medium`, `backtracking/hard` |
-| 73 | Feb 16 | 🟡 Number of Islands | 🟡 Max Area of Island | `graphs/medium` |
-| 74 | Feb 17 | 🟡 Clone Graph | 🟡 Rotting Oranges | `graphs/medium` |
-| 75 | Feb 18 | 🟡 Pacific Atlantic Water Flow | 🟡 Surrounded Regions | `graphs/medium` |
-| 76 | Feb 19 | 🟡 01 Matrix | 🟡 Shortest Path in Binary Matrix | `graphs/medium` |
-| 77 | Feb 20 | **Revision:** 🔁 re-solve #1 + 🟨 JS practice | 🔁 re-solve #2 | (each problem's own folder) |
+| Day | Date | Primary | Difficulty | Flexible slot (pick one) | Folder |
+| --: | --- | --- | --- | --- | --- |
+| 71 | Feb 14 | Generate Parentheses | Medium | Partner: Combination Sum II (Medium) · or 7-day revision: Maximum Subarray | `backtracking/medium` |
+| 72 | Feb 15 | Palindrome Partitioning | Medium | Partner: N-Queens (Hard) · or 7-day revision: Gas Station | `backtracking/medium` |
+| 73 | Feb 16 | Number of Islands | Medium | Partner: Max Area of Island (Medium) · or 7-day revision: Partition Labels | `graphs/medium` |
+| 74 | Feb 17 | Rotting Oranges | Medium | Partner: Clone Graph (Medium) · or 7-day revision: Subsets | `graphs/medium` |
+| 75 | Feb 18 | Pacific Atlantic Water Flow | Medium | Partner: Surrounded Regions (Medium) · or 7-day revision: Permutations | `graphs/medium` |
+| 76 | Feb 19 | Shortest Path in Binary Matrix | Medium | Partner: 01 Matrix (Medium) · or 7-day revision: Word Search | `graphs/medium` |
+| 77 | Feb 20 | **Revision day** | — | 21–30-day candidates: Binary Tree Level Order Traversal, Lowest Common Ancestor of a Binary Tree, Validate Binary Search Tree, Lowest Common Ancestor of a Binary Search Tree, Construct Binary Tree from Preorder and Inorder Traversal, Serialize and Deserialize Binary Tree, Implement Trie (Prefix Tree), Search Suggestions System · + this week's 🔴/🟡 · JS practice · Python translation | each problem's own folder |
 
 ### Week 12 · Graphs II (Days 78–84, Feb 21 – Feb 27)
 
 Dependencies (topological sort), union-find, and weighted shortest paths (Dijkstra).
 
-| Day | Date | Problem 1 | Problem 2 | Folder |
-| --: | --- | --- | --- | --- |
-| 78 | Feb 21 | 🟡 Course Schedule | 🟡 Course Schedule II | `graphs/medium` |
-| 79 | Feb 22 | 🟡 Number of Provinces | 🟡 Redundant Connection | `graphs/medium` |
-| 80 | Feb 23 | 🟡 Accounts Merge | 🟡 Is Graph Bipartite? | `graphs/medium` |
-| 81 | Feb 24 | 🔴 Word Ladder | 🟡 Evaluate Division | `graphs/hard`, `graphs/medium` |
-| 82 | Feb 25 | 🟡 Network Delay Time | 🟡 Cheapest Flights Within K Stops | `graphs/medium` |
-| 83 | Feb 26 | 🟡 Path With Minimum Effort | 🟡 Min Cost to Connect All Points | `graphs/medium` |
-| 84 | Feb 27 | **Revision:** 🔁 re-solve #1 + 🟨 JS practice | 🔁 re-solve #2 | (each problem's own folder) |
+| Day | Date | Primary | Difficulty | Flexible slot (pick one) | Folder |
+| --: | --- | --- | --- | --- | --- |
+| 78 | Feb 21 | Course Schedule | Medium | Partner: Course Schedule II (Medium) · or 7-day revision: Generate Parentheses | `graphs/medium` |
+| 79 | Feb 22 | Number of Provinces | Medium | Partner: Redundant Connection (Medium) · or 7-day revision: Palindrome Partitioning | `graphs/medium` |
+| 80 | Feb 23 | Accounts Merge | Medium | Partner: Is Graph Bipartite? (Medium) · or 7-day revision: Number of Islands | `graphs/medium` |
+| 81 | Feb 24 | Word Ladder | Hard | Partner: Evaluate Division (Medium) · or 7-day revision: Rotting Oranges | `graphs/hard` |
+| 82 | Feb 25 | Network Delay Time | Medium | Partner: Cheapest Flights Within K Stops (Medium) · or 7-day revision: Pacific Atlantic Water Flow | `graphs/medium` |
+| 83 | Feb 26 | Path With Minimum Effort | Medium | Partner: Min Cost to Connect All Points (Medium) · or 7-day revision: Shortest Path in Binary Matrix | `graphs/medium` |
+| 84 | Feb 27 | **Revision day** | — | 21–30-day candidates: Implement Trie (Prefix Tree), Search Suggestions System, Kth Largest Element in a Stream, Kth Largest Element in an Array, Task Scheduler, Find Median from Data Stream, Merge Intervals, Non-overlapping Intervals · + this week's 🔴/🟡 · JS practice · Python translation | each problem's own folder |
 
 ### Week 13 · Dynamic Programming I (Days 85–91, Feb 28 – Mar 6)
 
 Always three ways: recursion → memoisation → tabulation. Name the state in one sentence before coding.
 
-| Day | Date | Problem 1 | Problem 2 | Folder |
-| --: | --- | --- | --- | --- |
-| 85 | Feb 28 | 🟢 Climbing Stairs | 🟢 Min Cost Climbing Stairs | `dp/easy` |
-| 86 | Mar 1 | 🟡 House Robber | 🟡 House Robber II | `dp/medium` |
-| 87 | Mar 2 | 🟡 Coin Change | 🟡 Decode Ways | `dp/medium` |
-| 88 | Mar 3 | 🟡 Word Break | 🟡 Longest Increasing Subsequence | `dp/medium` |
-| 89 | Mar 4 | 🟡 Maximum Product Subarray | 🟡 Partition Equal Subset Sum | `dp/medium` |
-| 90 | Mar 5 | 🟡 Unique Paths | 🟡 Minimum Path Sum | `dp/medium` |
-| 91 | Mar 6 | **Revision:** 🔁 re-solve #1 + 🟨 JS practice | 🔁 re-solve #2 | (each problem's own folder) |
+| Day | Date | Primary | Difficulty | Flexible slot (pick one) | Folder |
+| --: | --- | --- | --- | --- | --- |
+| 85 | Feb 28 | Climbing Stairs | Easy | Partner: Min Cost Climbing Stairs (Easy) · or 7-day revision: Course Schedule | `dp/easy` |
+| 86 | Mar 1 | House Robber | Medium | Partner: House Robber II (Medium) · or 7-day revision: Number of Provinces | `dp/medium` |
+| 87 | Mar 2 | Coin Change | Medium | Partner: Decode Ways (Medium) · or 7-day revision: Accounts Merge | `dp/medium` |
+| 88 | Mar 3 | Word Break | Medium | Partner: Longest Increasing Subsequence (Medium) · or 7-day revision: Word Ladder | `dp/medium` |
+| 89 | Mar 4 | Partition Equal Subset Sum | Medium | Partner: Maximum Product Subarray (Medium) · or 7-day revision: Network Delay Time | `dp/medium` |
+| 90 | Mar 5 | Unique Paths | Medium | Partner: Minimum Path Sum (Medium) · or 7-day revision: Path With Minimum Effort | `dp/medium` |
+| 91 | Mar 6 | **Revision day** | — | 21–30-day candidates: Merge Intervals, Non-overlapping Intervals, Maximum Subarray, Gas Station, Partition Labels, Subsets, Permutations, Word Search · + this week's 🔴/🟡 · JS practice · Python translation | each problem's own folder |
 
 ### Week 14 · Dynamic Programming II + Bits (Days 92–98, Mar 7 – Mar 13)
 
 Two-string DP and state machines, then a light pass over bit tricks (rare in NL loops, so kept small).
 
-| Day | Date | Problem 1 | Problem 2 | Folder |
-| --: | --- | --- | --- | --- |
-| 92 | Mar 7 | 🟡 Longest Common Subsequence | 🟡 Edit Distance | `dp/medium` |
-| 93 | Mar 8 | 🟡 Longest Palindromic Substring | 🟡 Palindromic Substrings | `dp/medium` |
-| 94 | Mar 9 | 🟡 Coin Change II | 🟡 Target Sum | `dp/medium` |
-| 95 | Mar 10 | 🟡 Best Time to Buy and Sell Stock II | 🟡 Best Time to Buy and Sell Stock with Cooldown | `dp/medium` |
-| 96 | Mar 11 | 🟢 Single Number | 🟢 Missing Number | `bits-math/easy` |
-| 97 | Mar 12 | 🟢 Counting Bits | 🟡 Pow(x, n) | `bits-math/easy`, `bits-math/medium` |
-| 98 | Mar 13 | **Revision:** 🔁 re-solve #1 + 🟨 JS practice | 🔁 re-solve #2 | (each problem's own folder) |
+| Day | Date | Primary | Difficulty | Flexible slot (pick one) | Folder |
+| --: | --- | --- | --- | --- | --- |
+| 92 | Mar 7 | Longest Common Subsequence | Medium | Partner: Edit Distance (Medium) · or 7-day revision: Climbing Stairs | `dp/medium` |
+| 93 | Mar 8 | Longest Palindromic Substring | Medium | Partner: Palindromic Substrings (Medium) · or 7-day revision: House Robber | `dp/medium` |
+| 94 | Mar 9 | Coin Change II | Medium | Partner: Target Sum (Medium) · or 7-day revision: Coin Change | `dp/medium` |
+| 95 | Mar 10 | Best Time to Buy and Sell Stock II | Medium | Partner: Best Time to Buy and Sell Stock with Cooldown (Medium) · or 7-day revision: Word Break | `dp/medium` |
+| 96 | Mar 11 | Single Number | Easy | Partner: Missing Number (Easy) · or 7-day revision: Partition Equal Subset Sum | `bits-math/easy` |
+| 97 | Mar 12 | Pow(x, n) | Medium | Partner: Counting Bits (Easy) · or 7-day revision: Unique Paths | `bits-math/medium` |
+| 98 | Mar 13 | **Revision day** | — | 21–30-day candidates: Permutations, Word Search, Generate Parentheses, Palindrome Partitioning, Number of Islands, Rotting Oranges, Pacific Atlantic Water Flow, Shortest Path in Binary Matrix · + this week's 🔴/🟡 · JS practice · Python translation | each problem's own folder |
 
-### Days 99–100 · Final mocks (Mar 14 – Mar 15)
+### Days 99–100 · Final mock interviews (Mar 14 – Mar 15)
 
 | Day | Date | Task |
 | --: | --- | --- |
-| 99 | Mar 14 | **Netherlands-style mock:** 2 unseen mediums, 45 min each: clarify, talk aloud, write clean code, test it yourself, discuss trade-offs |
-| 100 | Mar 15 | **Final review:** re-solve the 2 🔴 you fear most + read all of `pattern recognition.md` + decide the maintenance plan (1 problem/day + weekly unseen medium) |
+| 99 | Mar 14 | **Mock interview:** 2 unseen mediums (if appropriate for the target roles), about 45 min each, in JavaScript. Realistic conditions: clarifying questions · explain the approach before coding · clean code · dry run and edge-case tests · complexity · follow-up questions · talking throughout |
+| 100 | Mar 15 | **Post-mock review + maintenance plan:** which patterns I recognised quickly · which I failed to recognise · implementation mistakes · communication gaps · topics that need another revision. Re-solve the weakest one from a blank file, then write the maintenance plan for after Day 100 (based on these results, e.g. 1 problem a day: unseen mediums from weak patterns + scheduled revisions + 1 mock a week) |
 
 ---
 
-## 6. If a day breaks
+## 8. Counts (audited 2026-12-06)
 
-- The 2 problems **move to the next day**; topics are never skipped, because later weeks build on earlier ones.
-- Never let two days in a row slip (same rule as `CONSISTENCY.md`). On a bad day, do the smallest honest unit: Chunks 0–2 for one problem, and finish tomorrow.
-- If you fall behind by more than 3 days, cut from the **end** of a week (the 🔴 Hard), not from the start.
+| Item | Count |
+| --- | --: |
+| Days in the plan | 100 |
+| Weekly revision days (Days 7, 14 … 98) | 14 |
+| Final mock days (Days 99–100) | 2 |
+| Study days | 84 |
+| … of which Day 1 is a review day (re-solves only, no new problem) | 1 |
+| **Study days with a new primary problem** | **83** |
+| **Primary problems (required core)** | **83** |
+| Pattern partners (scheduled, optional, flexible slot) | 82 |
+| Solved before the plan | 19 |
+| Bonus problems (optional, no folders yet) | 52 |
+| **Total problem inventory** (19 + 83 + 82 + 52) | **236** |
+
+**What changed from the earlier "184 core" count:** 184 was 19 solved + 165 scheduled problems at *two new problems a day*. With **one primary a day**, the same 165 scheduled problems are now 83 **primaries** (required) and 82 **pattern partners** (optional, done in the flexible slot when time allows). **No problem was removed**: the inventory is unchanged, and so is the bonus list. The required core is therefore **102** (19 + 83). Partners that aren't done by Day 100 feed the maintenance plan.
+
+Re-solves (Day 1, Day 8's recommended slot, revision days, next-day and 7-day revisions) are **never** counted as new problems.
 
 ---
 
-## 7. Beyond DSA: what else wins an NL offer (tracked in `fullstack-interview-prep`)
+## 9. If a day breaks
 
-DSA gets you through the coding rounds; it isn't enough on its own. These live in the main program, and are listed here so nothing gets forgotten:
-
-| Area | Where it's tracked |
-| --- | --- |
-| System design (senior rounds) | `system-design/README.md` |
-| Behavioural STAR stories: ownership, disagreement, feedback, failure (direct, concise style) | `interview/interview-book.md` |
-| AI Knowledge Base deep dive + CV defence | `interview/resume-defense.md` |
-| Visa: Highly Skilled Migrant route + **IND recognised-sponsor register** (check each company *before* applying) | `career/netherlands-roadmap.md`: tasks R1–R3 |
-| CV in a European format, LinkedIn set to NL + "open to relocation" | `career/netherlands-roadmap.md` |
-| Target-company list, each verified against the sponsor register | `career/netherlands-roadmap.md` |
-
----
-
-## 8. Why 184 core problems, not 200
-
-100 days × 2 = 200 slots, but not all of them are new problems:
-
-| Slots | Used for |
-| --: | --- |
-| 165 | **New problems** |
-| 28 | 14 revision days × 2 re-solves |
-| 3 | Re-solves on normal days (Day 1: Valid Anagram + Container; Day 8: Longest Substring) |
-| 4 | Days 99–100: final mocks |
-| **200** | |
-
-165 new + the 19 you'd already solved = **184 core problems**. The old 200-problem list was a wish list with no revision built in; it would have meant learning without consolidating. Of its 181 unsolved problems, 136 are in the core plan, 29 more-relevant ones were added (e.g. LRU-style design problems, Search Suggestions, Basic Calculator II, Dijkstra), and **all 45 others are in the Bonus list** at the bottom of [`progress.md`](progress.md). Nothing was thrown away. Pick bonus problems only after the day's 2 are done.
+- Do the smallest honest unit: Block 1 or 2 of the current primary, or the next-day revision alone. Pick up the rest next session (carry-forward rule).
+- Don't let two days in a row pass with nothing (same rule as `CONSISTENCY.md`).
+- If the schedule drifts by more than a week, skip **pattern partners**, never primaries or revisions.
