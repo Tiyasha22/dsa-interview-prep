@@ -234,3 +234,4 @@ They keep adjusting until they meet at the perfect pair.
 | Revision | Date | Status | Notes |
 | -------- | ---- | ------ | ----- |
 | First solve | 2026-07-23 to 2026-07-24 | 🟡 | moved from progress.md on 2026-12-06 |
+| 1 (Day 1 review) | 2026-12-06 | 🟡 | Needed some hints: first forgot the loop entirely, then put `sum` outside the loop again (same mistake as July), and fixed both after a while. Explained why `left++` is safe (1 + largest is 1's biggest possible sum). |

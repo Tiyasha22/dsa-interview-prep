@@ -26,17 +26,30 @@ Goal: go through every pattern from the first 19 problems, find what's solid and
 | Pattern | Recognition clue (in your words) | Confident? (Yes / Shaky / No) |
 | --- | --- | --- |
 | 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
+| 2 | "Check duplicates" | Yes |
+| 3 | "Count frequencies, number of occurrences" + (after a nudge) "the complement: the map finds it in O(1) instead of looping" | Yes (the complement clue needed a nudge) |
+| 4 | Two Sum II: sorted order lets each comparison rule out a whole number. Too small → `nums[left]` + the largest is already its biggest sum, so drop left. Too big → `nums[right]` + the smallest is already its smallest sum, so drop right. Saves the map's O(n) space | Mostly (the "too big" case needed a counterexample; the re-solve needed some hints) |
 | 5 | | |
 | 6 | | |
 | 7 | | |
 | 8 | | |
 
+## Two Sum recall (2026-12-06)
+
+| Question | My answer | Result |
+| --- | --- | --- |
+| What does the map store? | Key = the number, value = its index | ✅ Correct |
+| Insert-first on `[3,2,4]`, target 6, index 0 | First traced the normal order and jumped to the final answer ("4 is present"); after a step-by-step trace: returns `[0,0]`, the element pairs with itself | 🟡 Needed a nudge |
+| Trace `[3,3]`, target 6 (check-first) | Row 0 right; row 1 said it sets `3 → 1` (missed that `return` exits first); then said it returns `[3,0]` (key/value mix-up) | 🟡 Needed corrections |
+| Re-check: `map = {7: 2}`, `i = 4` → `[map.get(7), i]` | `[2, 4]` | ✅ Correct |
+
+**Mistakes I made (my own words):** "I wasn't going step by step, I just said what the final answer would be."
+**Also from this recall (Claude's note):** `return` exits the function, so lines after it never run · `map.get(key)` gives the **value** (the index), not the key.
+**Rule learned:** check the map **before** inserting, so every match is an *earlier, different* index. That's also why duplicates like `[3,3]` work.
+
 ## Re-solves
 
 | Problem | Time taken | Status | Notes |
 | --- | --- | :---: | --- |
-| Valid Anagram | | | |
+| Valid Anagram | one session | ✅ | No hints. Count s up / t down with an early exit; proved why no final zero-check is needed. Was 🔴 in July |
 | Container With Most Water | | | |

@@ -228,6 +228,7 @@ Answer these aloud before considering the problem complete:
 | Revision | Date | Status | Notes |
 | -------- | ---- | ------ | ----- |
 | First solve | 2026-07-19 | ✅ | moved from progress.md on 2026-12-06 |
+| 1 (Day 1 review) | 2026-12-06 | 🟡 | Didn't remember `map.has(complement)` inside the `if`; had to look it up. Recall: explained number → index and check-before-insert; mixed up key/value in the `[3,3]` trace (said it returns `[3,0]`), then got the re-check right. |
 | 1        |      |        |       |
 | 2        |      |        |       |
 | 3        |      |        |       |

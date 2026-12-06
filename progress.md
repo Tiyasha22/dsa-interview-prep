@@ -23,16 +23,16 @@ Follows [`100-day-plan.md`](100-day-plan.md). Day 1 = Sun 6 Dec 2026.
 | Arrays | [Richest Customer Wealth](arrays/easy/richest-customer-wealth/) | ✅ | 2026-07-19 |
 | Arrays | [Contains Duplicate](arrays/easy/duplicate-values/) | 🟡 |  |
 | Arrays | [Number of Good Pairs](arrays/easy/number-of-good-pairs/) | 🔴 |  |
-| Arrays / Hashing | [Valid Anagram](arrays/easy/valid%20Anagram/) | 🔴 |  |
+| Arrays / Hashing | [Valid Anagram](arrays/easy/valid%20Anagram/) | ✅ | 2026-12-06 |
 | Arrays / Greedy | [Best Time to Buy and Sell Stock](arrays/easy/best-time-to-buy-and-sell-stock.js/) | 🔴 |  |
 | Two Pointers | [Valid Palindrome](arrays/easy/valid-palindrome/) | 🟡 |  |
-| Arrays / Hashing | [Two Sum](arrays/easy/two-sum/) | ✅ |  |
+| Arrays / Hashing | [Two Sum](arrays/easy/two-sum/) | 🟡 | 2026-12-06 |
 | Two Pointers | [Reverse String](arrays/easy/reverse-strings/) | ✅ |  |
 | Two Pointers | [Merge Strings Alternately](arrays/easy/merge-array-alternately/) | ✅ |  |
 | Two Pointers | [Move Zeroes](arrays/easy/move-zeroes/) | ✅ |  |
 | Two Pointers | [Is Subsequence](arrays/easy/is-sequence/) | ✅ |  |
 | Two Pointers | [Valid Palindrome II](arrays/easy/valid-palindrome-II/) | ✅ |  |
-| Two Pointers | [Two Sum II - Input Array Is Sorted](arrays/medium/two-sum-II/) | 🟡 |  |
+| Two Pointers | [Two Sum II - Input Array Is Sorted](arrays/medium/two-sum-II/) | 🟡 | 2026-12-06 |
 | Two Pointers | [Container With Most Water](arrays/medium/container-with-most-water/) | 🔴 |  |
 | Two Pointers | [Max Number of K-Sum Pairs](arrays/medium/max-no-of-k-pairs/) | ✅ | 2026-07-31 |
 | Two Pointers | [3Sum](arrays/medium/3Sum/) | 🟡 |  |
