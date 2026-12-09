@@ -239,3 +239,4 @@ So always move the leaking wall.
 | Revision | Date | Status | Notes |
 | -------- | ---- | ------ | ----- |
 | First solve | 2026-07-24 | 🔴 | moved from progress.md on 2026-12-06 |
+| 1 (re-solve) | 2026-12-08 → 12-09 | 🟡 | Code solved on paper on 12-08, no hints; typed up 12-09 (`resolve-1.js`), correct, with width/area inside the loop. Reasoning: "the shorter line is the limiting line" ✅; the proof for why moving the taller line can't help needed a nudge, then: "height stays at most 1, width shrinks, so area can't beat 8". Second, clearer explanation (in my words): "If we move the taller wall inwards, the width decreases while the limiting height is not increasing, so the area does not improve … we are only eliminating the pairs that mathematically cannot produce a better area." On 12-07 I didn't remember the problem statement at all. |

@@ -16,7 +16,7 @@ The user's DSA practice repo, part of a larger interview-prep program. **The mai
 - **Never announce the pattern**: guide discovery with the questions in `pattern recognition.md`, one question per message. **No solution code up front.** Hints have 4 levels (nudge → relevant observation → general pattern → key implementation idea). There's no fixed time limit: if they ask for the solution after a genuine attempt, give it, explain it, mark the problem 🔴, and schedule a next-day re-solve from a blank file. Mastery = blank-file solve without hints + clear reasoning + complexity + 2 follow-ups.
 - Grade explanations against a senior (7-year) bar, and push for "Interview Explanation" answers that could be said out loud in 2–3 minutes.
 - Afterwards: help fill in the template's notes, update `progress.md` and `pattern recognition.md`, and add any good Q&A to `~/Development/Materials/fullstack-interview-prep/interview/interview-book.md`.
-- **Don't commit the user's work without asking.**
+- **Git (user's rule, 2026-12-09):** once a problem is solved and logged, **commit and push without asking**, together with the session log in `fullstack-interview-prep`.
 - Use they/them pronouns for the user unless they say otherwise.
 
 ## DSA Teaching Protocol

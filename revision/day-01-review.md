@@ -52,4 +52,4 @@ Goal: go through every pattern from the first 19 problems, find what's solid and
 | Problem | Time taken | Status | Notes |
 | --- | --- | :---: | --- |
 | Valid Anagram | one session | ✅ | No hints. Count s up / t down with an early exit; proved why no final zero-check is needed. Was 🔴 in July |
-| Container With Most Water | | | |
+| Container With Most Water | done on paper 12-08 | 🟡 | Code correct with no hints; the "why not move the taller line" proof needed one nudge. Was 🔴 in July |

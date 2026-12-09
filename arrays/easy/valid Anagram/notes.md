@@ -207,6 +207,7 @@ Choose a HashMap when the problem asks:
 | -------- | ---- | ------ | ----- |
 | First solve | 2026-07-14 | 🔴 | moved from progress.md on 2026-12-06 |
 | 1 (Day 1 review) | 2026-12-06 | ✅ | Blank file, no hints. Plan in my words: "use a map, count s up, count t down, check zeros". Code: length check + early `return false` when a count is missing/0. Explained why no final zero-check is needed: "same length, so no count can be left over". Brute force: sort, O(n log n). |
+| 2 (pen and paper) | 2026-12-08 | ✅ | Re-solved on paper, away from the laptop, no hints. |
 | 1        |      |        |       |
 | 2        |      |        |       |
 | 3        |      |        |       |

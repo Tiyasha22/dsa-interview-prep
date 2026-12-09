@@ -23,17 +23,17 @@ Follows [`100-day-plan.md`](100-day-plan.md). Day 1 = Sun 6 Dec 2026.
 | Arrays | [Richest Customer Wealth](arrays/easy/richest-customer-wealth/) | ✅ | 2026-07-19 |
 | Arrays | [Contains Duplicate](arrays/easy/duplicate-values/) | 🟡 |  |
 | Arrays | [Number of Good Pairs](arrays/easy/number-of-good-pairs/) | 🔴 |  |
-| Arrays / Hashing | [Valid Anagram](arrays/easy/valid%20Anagram/) | ✅ | 2026-12-06 |
+| Arrays / Hashing | [Valid Anagram](arrays/easy/valid%20Anagram/) | ✅ | 2026-12-08 |
 | Arrays / Greedy | [Best Time to Buy and Sell Stock](arrays/easy/best-time-to-buy-and-sell-stock.js/) | 🔴 |  |
 | Two Pointers | [Valid Palindrome](arrays/easy/valid-palindrome/) | 🟡 |  |
-| Arrays / Hashing | [Two Sum](arrays/easy/two-sum/) | 🟡 | 2026-12-06 |
+| Arrays / Hashing | [Two Sum](arrays/easy/two-sum/) | ✅ | 2026-12-08 |
 | Two Pointers | [Reverse String](arrays/easy/reverse-strings/) | ✅ |  |
 | Two Pointers | [Merge Strings Alternately](arrays/easy/merge-array-alternately/) | ✅ |  |
 | Two Pointers | [Move Zeroes](arrays/easy/move-zeroes/) | ✅ |  |
 | Two Pointers | [Is Subsequence](arrays/easy/is-sequence/) | ✅ |  |
 | Two Pointers | [Valid Palindrome II](arrays/easy/valid-palindrome-II/) | ✅ |  |
 | Two Pointers | [Two Sum II - Input Array Is Sorted](arrays/medium/two-sum-II/) | 🟡 | 2026-12-06 |
-| Two Pointers | [Container With Most Water](arrays/medium/container-with-most-water/) | 🔴 |  |
+| Two Pointers | [Container With Most Water](arrays/medium/container-with-most-water/) | 🟡 | 2026-12-09 |
 | Two Pointers | [Max Number of K-Sum Pairs](arrays/medium/max-no-of-k-pairs/) | ✅ | 2026-07-31 |
 | Two Pointers | [3Sum](arrays/medium/3Sum/) | 🟡 |  |
 | Sliding Window | [Longest Substring Without Repeating Characters](arrays/medium/longest-substring-without-repeating-character/) | 🟡 |  |
@@ -46,7 +46,7 @@ Follows [`100-day-plan.md`](100-day-plan.md). Day 1 = Sun 6 Dec 2026.
 
 | Pattern | Problem | Status | Revision date |
 | --- | --- | :---: | --- |
-| Hashing / Frequency key | [Group Anagrams](arrays/medium/group-anagrams/) | ⬜ |  |
+| Hashing / Frequency key | [Group Anagrams](arrays/medium/group-anagrams/) | 🟡 | 2026-12-09 |
 | Hashing / Set | [Longest Consecutive Sequence](arrays/medium/longest-consecutive-sequence/) | ⬜ |  |
 | Hashing / Matrix | [Valid Sudoku](arrays/medium/valid-sudoku/) | ⬜ |  |
 | Two Pointers / Dutch flag | [Sort Colors](arrays/medium/sort-colors/) | ⬜ |  |

@@ -5,7 +5,7 @@
 **Pattern:** Hashing / Frequency key
 
 **Study Day:** Day 2 (Week 1: Review + Hashing + Two Pointers)
-**Date:**
+**Date:** 2026-12-09
 
 ---
 
@@ -108,7 +108,7 @@ Every row is one genuine attempt **from a blank file**, without looking at the o
 
 | Revision | Date | Status | Notes |
 | -------- | ---- | ------ | ----- |
-| First solve |      |        |       |
+| First solve | 2026-12-09 | 🟡 | Code written myself (sorted word as the key, object of arrays, `Object.values`); looked up `Object.values` vs `Object.keys`. Bugs fixed from submit errors: `groups`/`group` and `str`/`strs` typos, and missing `[ ]` in the `else` (each value must be an array so later words can be pushed). Key observation, after a nudge: "same letters with same counts, so sorting gives same string" (first said "because it's the most efficient", which isn't the reason). Complexity: guessed `n log k`; taught (cost of one word) × n = O(n · k log k). Follow-up: count key → O(n · k) ✅. Next: re-solve from a blank file tomorrow. |
 | 1 (next day) |      |        |       |
 | 2 (~7 days)  |      |        |       |
 | 3 (21–30 days) |    |        |       |
