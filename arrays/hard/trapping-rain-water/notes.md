@@ -4,7 +4,7 @@
 
 **Pattern:** Two Pointers / Prefix max
 
-**Study Day:** Day 6 (Week 1: Review + Hashing + Two Pointers)
+**Study Day:** Two Pointers block, day 6 (Tue 22 Dec 2026)
 **Date:**
 
 ---

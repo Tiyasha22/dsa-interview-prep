@@ -4,7 +4,7 @@
 
 **Pattern:** Hashing / Set
 
-**Study Day:** Day 3 (Week 1: Review + Hashing + Two Pointers)
+**Study Day:** Hashing block, day 4 (Sun 27 Dec 2026)
 **Date:**
 
 ---

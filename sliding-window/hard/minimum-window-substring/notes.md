@@ -4,7 +4,7 @@
 
 **Pattern:** Sliding Window / Variable + frequency
 
-**Study Day:** Day 13 (Week 2: Sliding Window)
+**Study Day:** Sliding Window block, day 6 (Tue 05 Jan 2027)
 **Date:**
 
 ---

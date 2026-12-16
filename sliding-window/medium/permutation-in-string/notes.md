@@ -4,7 +4,7 @@
 
 **Pattern:** Sliding Window / Fixed + frequency
 
-**Study Day:** Day 11 (Week 2: Sliding Window)
+**Study Day:** Sliding Window block, day 5 (Mon 04 Jan 2027)
 **Date:**
 
 ---

@@ -4,7 +4,7 @@
 
 **Pattern:** Sliding Window / Fixed
 
-**Study Day:** Day 8 (Week 2: Sliding Window)
+**Study Day:** Sliding Window block, day 1 (Thu 31 Dec 2026)
 **Date:**
 
 ---

@@ -4,7 +4,7 @@
 
 **Pattern:** Two Pointers / Read-write
 
-**Study Day:** Day 5 (Week 1: Review + Hashing + Two Pointers)
+**Study Day:** Two Pointers block, day 1 (Thu 17 Dec 2026)
 **Date:**
 
 ---

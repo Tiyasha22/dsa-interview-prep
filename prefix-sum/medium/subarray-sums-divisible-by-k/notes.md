@@ -4,7 +4,7 @@
 
 **Pattern:** Prefix Sum / Modulo
 
-**Study Day:** Day 17 (Week 3: Prefix Sum + Stack)
+**Study Day:** Prefix Sum block, day 5 (Mon 11 Jan 2027)
 **Date:**
 
 ---

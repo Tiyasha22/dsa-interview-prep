@@ -144,6 +144,64 @@ Trading firms (e.g. Optiver, IMC) are commonly reported to set a much harder DSA
 
 Each study day: **Primary** (required) · **Flexible slot** (pick one, optional). The next-day revision of yesterday's primary is implied every day and not repeated in the table. Difficulty is plain text; status emojis belong only to `progress.md`.
 
+### Pattern blocks (from 2026-12-17, the user's decision)
+
+**Why:** one pattern at a time gives time to settle into it and understand it deeply, instead of jumping between patterns every day. Progression: **Two Pointers → Hashing → Sliding Window → Prefix Sum**.
+
+**A block is 7 days:**
+
+| Day | Activity |
+| --- | --- |
+| 1 | Learn the pattern, solve Easy 1 |
+| 2 | Solve Easy 2, revise Easy 1 |
+| 3 | Solve Medium 1 |
+| 4 | Solve Medium 2 |
+| 5 | Solve Medium 3 / revisit difficult questions |
+| 6 | **Step-up:** one level up from, or a twist on, a problem already solved in the block (not a specialised Hard) |
+| 7 | Re-solve without notes + **one previously unseen question, pattern not given** + pattern wrap-up |
+
+**Day 7, the unseen question:** this is how "knowing how to solve a problem" becomes "recognising how to solve it". Answer, in order: (1) What information does the problem give me? (2) What is the brute-force approach? (3) What makes it inefficient? (4) Which pattern could optimise it? (5) Why does that pattern work? Then the **pattern wrap-up**, in my own words: what kinds of questions it solves, its recognition clues, other places it's used (added to `pattern recognition.md`).
+
+**Expectations:**
+- **Six problems a week is a target, not a deadline.** A Medium may take two days at first; the block just stretches.
+- **Build logic, no unnecessary questions:** every problem is there because it teaches a step of the pattern. Being independently fluent in the common Easy and Medium problems matters more than Hards; Day 6 is a step-up that reuses the block's idea, not a specialised Hard.
+- **First milestone, 23 Dec:** solve 2 Easy and at least 2 Medium Two Pointers problems independently, then revisit them without notes.
+- Older due re-solves (3Sum, Good Pairs, Longest Substring, Running Sum) go on the Day 7s.
+- First Missing Positive moves to a future **Array Indexing / Cyclic Sort** block; Majority Element stays optional (Bonus). Max Points on a Line, Sliding Window Maximum and other specialised Hards are out of the blocks.
+
+| Block | Day | Date | Task | Folder |
+| --- | --- | --- | --- | --- |
+| Two Pointers | 1 | Thu 17 Dec | Learn the pattern · Easy 1: Remove Duplicates from Sorted Array (Easy) | `arrays/easy/remove-duplicates-from-sorted-array` |
+| Two Pointers | 2 | Fri 18 Dec | Easy 2: Squares of a Sorted Array (Easy) · *Revise Easy 1: Remove Duplicates from Sorted Array* | `arrays/easy/squares-of-a-sorted-array` |
+| Two Pointers | 3 | Sat 19 Dec | Medium 1: Sort Colors (Medium) | `arrays/medium/sort-colors` |
+| Two Pointers | 4 | Sun 20 Dec | Medium 2: Boats to Save People (Medium) | `arrays/medium/boats-to-save-people` |
+| Two Pointers | 5 | Mon 21 Dec | Medium 3: Container With Most Water (Medium) · *Revisit difficult questions* | `arrays/medium/container-with-most-water` |
+| Two Pointers | 6 | Tue 22 Dec | Step-up: Trapping Rain Water (Hard) · *builds on Container With Most Water* | `arrays/hard/trapping-rain-water` |
+| Two Pointers | 7 | Wed 23 Dec | **Unseen question, pattern not given (answer the 5 questions) + re-solve without notes** · *Pattern wrap-up · also due: 3Sum (hinted) · MILESTONE: 2 Easy + 2 Medium solved independently, then re-solved without notes* | — |
+| Hashing | 1 | Thu 24 Dec | Learn the pattern · Easy 1: Two Sum (Easy) | `arrays/easy/two-sum` |
+| Hashing | 2 | Fri 25 Dec | Easy 2: Isomorphic Strings (Easy) · *Revise Easy 1: Two Sum* | `strings/easy/isomorphic-strings` |
+| Hashing | 3 | Sat 26 Dec | Medium 1: Group Anagrams (Medium) | `arrays/medium/group-anagrams` |
+| Hashing | 4 | Sun 27 Dec | Medium 2: Longest Consecutive Sequence (Medium) | `arrays/medium/longest-consecutive-sequence` |
+| Hashing | 5 | Mon 28 Dec | Medium 3: Top K Frequent Elements (Medium) · *Revisit difficult questions · understand the hash-map part separately from the heap / bucket part* | `arrays/medium/top-k-frequent-elements` |
+| Hashing | 6 | Tue 29 Dec | Step-up: 4Sum II (Medium) · *builds on Two Sum* | `arrays/medium/4sum-ii` |
+| Hashing | 7 | Wed 30 Dec | **Unseen question, pattern not given (answer the 5 questions) + re-solve without notes** · *Pattern wrap-up · also due: Number of Good Pairs (needed the solution)* | — |
+| Sliding Window | 1 | Thu 31 Dec | Learn the pattern · Easy 1: Maximum Average Subarray I (Easy) | `sliding-window/easy/maximum-average-subarray-i` |
+| Sliding Window | 2 | Fri 01 Jan | Easy 2: Contains Duplicate II (Easy) · *Revise Easy 1: Maximum Average Subarray I* | `sliding-window/easy/contains-duplicate-ii` |
+| Sliding Window | 3 | Sat 02 Jan | Medium 1: Minimum Size Subarray Sum (Medium) | `sliding-window/medium/minimum-size-subarray-sum` |
+| Sliding Window | 4 | Sun 03 Jan | Medium 2: Longest Repeating Character Replacement (Medium) | `sliding-window/medium/longest-repeating-character-replacement` |
+| Sliding Window | 5 | Mon 04 Jan | Medium 3: Permutation in String (Medium) · *Revisit difficult questions* | `sliding-window/medium/permutation-in-string` |
+| Sliding Window | 6 | Tue 05 Jan | Step-up: Minimum Window Substring (Hard) · *builds on Permutation in String* | `sliding-window/hard/minimum-window-substring` |
+| Sliding Window | 7 | Wed 06 Jan | **Unseen question, pattern not given (answer the 5 questions) + re-solve without notes** · *Pattern wrap-up · also due: Longest Substring Without Repeating Characters (hinted)* | — |
+| Prefix Sum | 1 | Thu 07 Jan | Learn the pattern · Easy 1: Find Pivot Index (Easy) | `prefix-sum/easy/find-pivot-index` |
+| Prefix Sum | 2 | Fri 08 Jan | Easy 2: Range Sum Query - Immutable (Easy) · *Revise Easy 1: Find Pivot Index* | `prefix-sum/easy/range-sum-query-immutable` |
+| Prefix Sum | 3 | Sat 09 Jan | Medium 1: Product of Array Except Self (Medium) | `arrays/medium/product-of-array-except-self` |
+| Prefix Sum | 4 | Sun 10 Jan | Medium 2: Subarray Sum Equals K (Medium) | `prefix-sum/medium/subarray-sum-equals-k` |
+| Prefix Sum | 5 | Mon 11 Jan | Medium 3: Subarray Sums Divisible by K (Medium) · *Revisit difficult questions* | `prefix-sum/medium/subarray-sums-divisible-by-k` |
+| Prefix Sum | 6 | Tue 12 Jan | Step-up: Contiguous Array (Medium) · *builds on Subarray Sum Equals K* | `prefix-sum/medium/contiguous-array` |
+| Prefix Sum | 7 | Wed 13 Jan | **Unseen question, pattern not given (answer the 5 questions) + re-solve without notes** · *Pattern wrap-up · also due: Running Sum (hinted)* | — |
+
+The weekly tables below still list every problem (nothing removed). For Weeks 1–5 they're superseded by the blocks above; problems not in a block (e.g. Valid Sudoku, Spiral Matrix, the other sliding-window and prefix-sum partners) stay optional partners. **From 14 Jan**, the remaining weeks (Stack onward) are turned into blocks the same way at the 13 Jan review.
+
 ### Week 1 · Review + Hashing + Two Pointers (Days 1–7, Dec 6 – Dec 12)
 
 Fix the weakest base first: HashMap/frequency counting and two-pointer reasoning. Everything later (sliding window, prefix sum, graphs) leans on hash maps.
@@ -366,6 +424,8 @@ Two-string DP and state machines, then a light pass over bit tricks (rare in NL 
 | **Total problem inventory** (19 + 83 + 82 + 52) | **236** |
 
 **What changed from the earlier "184 core" count:** 184 was 19 solved + 165 scheduled problems at *two new problems a day*. With **one primary a day**, the same 165 scheduled problems are now 83 **primaries** (required) and 82 **pattern partners** (optional, done in the flexible slot when time allows). **No problem was removed**: the inventory is unchanged, and so is the bonus list. The required core is therefore **102** (19 + 83). Partners that aren't done by Day 100 feed the maintenance plan.
+
+**Pattern blocks (2026-12-17):** 3 new problems added (see `progress.md`, "Added for pattern blocks"); Squares of a Sorted Array moved from Bonus into a block. The counts above are from before this change.
 
 Re-solves (Day 1, Day 8's recommended slot, revision days, next-day and 7-day revisions) are **never** counted as new problems.
 

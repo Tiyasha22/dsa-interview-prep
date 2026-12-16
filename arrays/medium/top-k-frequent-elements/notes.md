@@ -4,7 +4,7 @@
 
 **Pattern:** Hashing / Bucket sort
 
-**Study Day:** Day 2 (Week 1: Review + Hashing + Two Pointers)
+**Study Day:** Hashing block, day 5 (Mon 28 Dec 2026)
 **Date:**
 
 ---

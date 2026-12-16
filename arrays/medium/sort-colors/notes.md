@@ -4,7 +4,7 @@
 
 **Pattern:** Two Pointers / Dutch flag
 
-**Study Day:** Day 5 (Week 1: Review + Hashing + Two Pointers)
+**Study Day:** Two Pointers block, day 3 (Sat 19 Dec 2026)
 **Date:**
 
 ---

@@ -4,7 +4,7 @@
 
 **Pattern:** Prefix / Suffix products
 
-**Study Day:** Day 3 (Week 1: Review + Hashing + Two Pointers)
+**Study Day:** Prefix Sum block, day 3 (Sat 09 Jan 2027)
 **Date:**
 
 ---

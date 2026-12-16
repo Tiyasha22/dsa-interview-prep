@@ -4,6 +4,8 @@ Follows [`100-day-plan.md`](100-day-plan.md). Day 1 = Sun 6 Dec 2026.
 
 **Primary problems:** 0 / 83 · **Pattern partners (optional):** 0 / 82 · **Bonus (optional):** 0 / 52 · **Solved before the plan:** 19
 
+**From 2026-12-17, DSA runs in pattern blocks** (`100-day-plan.md` §7, "Pattern blocks"): one pattern per 7-day block (2 Easy, 3 Medium, 1 step-up: a twist on an earlier problem, not a specialised Hard), ending with an unseen question whose pattern isn't given. The rows below stay where they are; the block order lives in the plan and the tracker PDF.
+
 **Status:** ⬜ Not started · ✅ Solved independently · 🟡 Needed a hint · 🔴 Needed the solution · 🔁 Needs revision (couldn't reproduce it)
 
 **Rules:**
@@ -375,6 +377,15 @@ Follows [`100-day-plan.md`](100-day-plan.md). Day 1 = Sun 6 Dec 2026.
 
 ---
 
+## Added for pattern blocks (2026-12-17)
+
+New problems needed for the blocks. (Squares of a Sorted Array moved from Bonus into the Two Pointers block; its row stays in Bonus.)
+
+| Pattern | Problem | Status | Revision date |
+| --- | --- | :---: | --- |
+| Hashing / Isomorphism | [Isomorphic Strings](strings/easy/isomorphic-strings/) | ⬜ |  |
+| Hashing / Pair sums | [4Sum II](arrays/medium/4sum-ii/) | ⬜ |  |
+
 ## Bonus (52, optional)
 
 Only after the day's primary problem and due revisions. No folders yet: create `<topic>/<difficulty>/<slug>/` with [`notes.md`](notes.md) when you pick one up.
@@ -390,7 +401,7 @@ Only after the day's primary problem and due revisions. No folders yet: create `
 | Cyclic sort | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | ⬜ |  |
 | Hashing / Boyer-Moore | [Majority Element](https://leetcode.com/problems/majority-element/) | ⬜ |  |
 | Two Pointers | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | ⬜ |  |
-| Two Pointers | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | ⬜ |  |
+| Two Pointers | [Squares of a Sorted Array](arrays/easy/squares-of-a-sorted-array/) | ⬜ |  |
 | Heap / Design | [Design Twitter](https://leetcode.com/problems/design-twitter/) | ⬜ |  |
 | Binary Search / Design | [Snapshot Array](https://leetcode.com/problems/snapshot-array/) | ⬜ |  |
 | Heap / Greedy | [Reorganize String](https://leetcode.com/problems/reorganize-string/) | ⬜ |  |

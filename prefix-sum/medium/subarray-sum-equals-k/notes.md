@@ -4,7 +4,7 @@
 
 **Pattern:** Prefix Sum + Hashing
 
-**Study Day:** Day 16 (Week 3: Prefix Sum + Stack)
+**Study Day:** Prefix Sum block, day 4 (Sun 10 Jan 2027)
 **Date:**
 
 ---

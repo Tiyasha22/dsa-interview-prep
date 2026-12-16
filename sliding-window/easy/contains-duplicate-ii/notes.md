@@ -4,7 +4,7 @@
 
 **Pattern:** Sliding Window / Set
 
-**Study Day:** Day 12 (Week 2: Sliding Window)
+**Study Day:** Sliding Window block, day 2 (Fri 01 Jan 2027)
 **Date:**
 
 ---

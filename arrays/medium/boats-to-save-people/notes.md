@@ -4,7 +4,7 @@
 
 **Pattern:** Two Pointers / Greedy
 
-**Study Day:** Day 6 (Week 1: Review + Hashing + Two Pointers)
+**Study Day:** Two Pointers block, day 4 (Sun 20 Dec 2026)
 **Date:**
 
 ---
