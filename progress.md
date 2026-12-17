@@ -48,7 +48,7 @@ Follows [`100-day-plan.md`](100-day-plan.md). Day 1 = Sun 6 Dec 2026.
 
 | Pattern | Problem | Status | Revision date |
 | --- | --- | :---: | --- |
-| Hashing / Frequency key | [Group Anagrams](arrays/medium/group-anagrams/) | 🟡 | 2026-12-09 |
+| Hashing / Frequency key | [Group Anagrams](arrays/medium/group-anagrams/) | ✅ | 2026-12-17 |
 | Hashing / Set | [Longest Consecutive Sequence](arrays/medium/longest-consecutive-sequence/) | ⬜ |  |
 | Hashing / Matrix | [Valid Sudoku](arrays/medium/valid-sudoku/) | ⬜ |  |
 | Two Pointers / Dutch flag | [Sort Colors](arrays/medium/sort-colors/) | ⬜ |  |
