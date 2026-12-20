@@ -5,7 +5,7 @@
 **Pattern:** Two Pointers
 
 **Study Day:** Two Pointers block, day 2 (Fri 18 Dec 2026)
-**Date:**
+**Date:** 2026-12-20
 
 ---
 
@@ -108,7 +108,8 @@ Every row is one genuine attempt **from a blank file**, without looking at the o
 
 | Revision | Date | Status | Notes |
 | -------- | ---- | ------ | ----- |
-| First solve |      |        |       |
+| First solve | before 2026-12-20 | — | Solved on my own outside a session (not logged). |
+| 1 (revise) | 2026-12-20 | ✅ | Blank file, no help (`squares-of-a-sorted-array.js`). Bugs I fixed myself: wrote `nums[position]` (overwrites values not read yet → needs a separate `result`), `<` instead of `<=` (the last element when `left === right` never gets placed). Key observation, after one nudge (first said "the largest is always on the right"): "either end": the largest square is at one of the two ends, the smallest is somewhere near zero, so fill from the back. |
 | 1 (next day) |      |        |       |
 | 2 (~7 days)  |      |        |       |
 | 3 (21–30 days) |    |        |       |

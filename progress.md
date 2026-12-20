@@ -401,7 +401,7 @@ Only after the day's primary problem and due revisions. No folders yet: create `
 | Cyclic sort | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | ⬜ |  |
 | Hashing / Boyer-Moore | [Majority Element](https://leetcode.com/problems/majority-element/) | ⬜ |  |
 | Two Pointers | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | ⬜ |  |
-| Two Pointers | [Squares of a Sorted Array](arrays/easy/squares-of-a-sorted-array/) | ⬜ |  |
+| Two Pointers | [Squares of a Sorted Array](arrays/easy/squares-of-a-sorted-array/) | ✅ | 2026-12-20 |
 | Heap / Design | [Design Twitter](https://leetcode.com/problems/design-twitter/) | ⬜ |  |
 | Binary Search / Design | [Snapshot Array](https://leetcode.com/problems/snapshot-array/) | ⬜ |  |
 | Heap / Greedy | [Reorganize String](https://leetcode.com/problems/reorganize-string/) | ⬜ |  |
