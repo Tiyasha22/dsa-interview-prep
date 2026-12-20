@@ -61,7 +61,7 @@ Follows [`100-day-plan.md`](100-day-plan.md). Day 1 = Sun 6 Dec 2026.
 | Hashing / Bucket sort | [Top K Frequent Elements](arrays/medium/top-k-frequent-elements/) | ⬜ |  |
 | Prefix / Suffix products | [Product of Array Except Self](arrays/medium/product-of-array-except-self/) | ⬜ |  |
 | Matrix traversal | [Spiral Matrix](arrays/medium/spiral-matrix/) | ⬜ |  |
-| Two Pointers / Read-write | [Remove Duplicates from Sorted Array](arrays/easy/remove-duplicates-from-sorted-array/) | ⬜ |  |
+| Two Pointers / Read-write | [Remove Duplicates from Sorted Array](arrays/easy/remove-duplicates-from-sorted-array/) | ✅ |  |
 | Two Pointers / Greedy | [Boats to Save People](arrays/medium/boats-to-save-people/) | ⬜ |  |
 
 ## Week 2: Sliding Window (Days 8–14)

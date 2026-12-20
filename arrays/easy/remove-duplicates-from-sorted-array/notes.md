@@ -5,7 +5,7 @@
 **Pattern:** Two Pointers / Read-write
 
 **Study Day:** Two Pointers block, day 1 (Thu 17 Dec 2026)
-**Date:**
+**Date:** 2026-12-20
 
 ---
 
@@ -108,7 +108,7 @@ Every row is one genuine attempt **from a blank file**, without looking at the o
 
 | Revision | Date | Status | Notes |
 | -------- | ---- | ------ | ----- |
-| First solve |      |        |       |
+| First solve | 2026-12-17 → 12-20 | ✅ | Two Pointers block day 1. Recognised read/write from "in place"; key observation: "they're adjacent, so compare with the last kept element"; plan: "slow is last unique index, start at 0, return slow+1" (`fast` starts at 1 was added by Claude). Code on my own; fixed myself: `i = 0` (harmless, compares nums[0] with itself) and `nums[x] = nums[i]` reversed (real bug: overwrites the new value). Polish: name the pointers slow/fast, not x/i. |
 | 1 (next day) |      |        |       |
 | 2 (~7 days)  |      |        |       |
 | 3 (21–30 days) |    |        |       |
