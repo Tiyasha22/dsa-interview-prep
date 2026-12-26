@@ -5,7 +5,7 @@
 **Pattern:** Two Pointers / Greedy
 
 **Study Day:** Two Pointers block, day 4 (Sun 20 Dec 2026)
-**Date:**
+**Date:** 2026-12-26
 
 ---
 
@@ -108,7 +108,7 @@ Every row is one genuine attempt **from a blank file**, without looking at the o
 
 | Revision | Date | Status | Notes |
 | -------- | ---- | ------ | ----- |
-| First solve |      |        |       |
+| First solve | 2026-12-26 | 🟡 | Brute force: "try every possible pairing" (exponential). Key observation: the heaviest person's best partner is "the lightest person, because they leave the most room". Case 1 pair them ✅; case 2 first said "send them separately" → after one hint: "lightest stays and can pair with the next heaviest". Sorting to find the ends ✅. Code on my own; forgot the sort first. Refactored so `right--` and `boat++` happen once. Complexity: O(n log n) from the sort, O(1) extra (taught: V8 sort can use O(n); `sort` mutates the input). |
 | 1 (next day) |      |        |       |
 | 2 (~7 days)  |      |        |       |
 | 3 (21–30 days) |    |        |       |
