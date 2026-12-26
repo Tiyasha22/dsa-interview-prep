@@ -35,7 +35,7 @@ Follows [`100-day-plan.md`](100-day-plan.md). Day 1 = Sun 6 Dec 2026.
 | Two Pointers | [Is Subsequence](arrays/easy/is-sequence/) | ✅ |  |
 | Two Pointers | [Valid Palindrome II](arrays/easy/valid-palindrome-II/) | ✅ |  |
 | Two Pointers | [Two Sum II - Input Array Is Sorted](arrays/medium/two-sum-II/) | 🟡 | 2026-12-06 |
-| Two Pointers | [Container With Most Water](arrays/medium/container-with-most-water/) | 🟡 | 2026-12-09 |
+| Two Pointers | [Container With Most Water](arrays/medium/container-with-most-water/) | 🟡 | 2026-12-26 |
 | Two Pointers | [Max Number of K-Sum Pairs](arrays/medium/max-no-of-k-pairs/) | ✅ | 2026-07-31 |
 | Two Pointers | [3Sum](arrays/medium/3Sum/) | 🟡 |  |
 | Sliding Window | [Longest Substring Without Repeating Characters](arrays/medium/longest-substring-without-repeating-character/) | 🟡 |  |
